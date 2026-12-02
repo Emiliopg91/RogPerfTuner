@@ -34,7 +34,12 @@ def generate_changelog(rel_version, rel_release):
     def get_previous_version_tag():
         tags = run_git(["git", "tag", "--sort=-creatordate"]).splitlines()
 
-        matched_tags = [tag for tag in tags if TAG_REGEX.match(tag)]
+        # The tag of the version being released already exists at this point
+        matched_tags = [
+            tag
+            for tag in tags
+            if TAG_REGEX.match(tag) and tag.split("-")[0] != rel_version
+        ]
 
         if len(matched_tags) > 0:
             return matched_tags[0]
@@ -198,7 +203,7 @@ if __name__ == "__main__":
 
     other_sufix = "-git"
     sufix = ""
-    ref = "tag=$pkgver-$pkgrel"
+    ref = "tag=$pkgver"
     env = ""
     if os.environ.get("IN_TEST", None) is not None:
         version = subprocess.check_output(
