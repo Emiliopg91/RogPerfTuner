@@ -58,9 +58,15 @@ impl ScxCtlClient {
             available_sched,
             state: Mutex::new(ScxState {
                 current,
-                current_powersave: "performance".into(),
+                // Unknown for a scheduler started before this application: the first `start` applies it again
+                current_powersave: String::new(),
             }),
         }
+    }
+
+    /// Running sched_ext scheduler
+    pub fn current(&self) -> Option<String> {
+        self.state.lock().unwrap().current.clone()
     }
 
     pub fn available(&self) -> bool {
@@ -71,16 +77,17 @@ impl ScxCtlClient {
         self.available_sched.keys().cloned().collect()
     }
 
-    pub fn start(&self, name: &str, powersave: bool) {
+    /// Starts (or switches to) a scheduler, returning whether it is running.
+    pub fn start(&self, name: &str, powersave: bool) -> bool {
         let new_mode = if powersave { "powersave" } else { "performance" };
         let Some(args) = self.available_sched.get(name) else {
             error!(target: LOG_SCX, "Scheduler {name} not available");
-            return;
+            return false;
         };
         let mut state = self.state.lock().unwrap();
         if state.current.as_deref() == Some(name) && state.current_powersave == new_mode {
             debug!(target: LOG_SCX, "Scheduler {name}-{new_mode} already applied");
-            return;
+            return true;
         }
         let action = match &state.current {
             Some(cur) => {
@@ -92,19 +99,23 @@ impl ScxCtlClient {
                 "start"
             }
         };
-        tabbed(|| {
+        let applied = tabbed(|| {
             let res = self.cmd.run(
                 &format!("{action} --sched {name} --args=\"{}\"", args[if powersave { 1 } else { 0 }]),
-                false,
+                true,
                 true,
             );
-            match res {
+            match &res {
                 Ok(_) => debug!(target: LOG_SCX, "Scheduler applied succesfully"),
                 Err(e) => error!(target: LOG_SCX, "Error applying scheduler: {e}"),
             }
+            res.is_ok()
         });
-        state.current = Some(name.to_string());
-        state.current_powersave = new_mode.to_string();
+        if applied {
+            state.current = Some(name.to_string());
+            state.current_powersave = new_mode.to_string();
+        }
+        applied
     }
 
     pub fn stop(&self) {

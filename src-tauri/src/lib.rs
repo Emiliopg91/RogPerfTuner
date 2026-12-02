@@ -114,7 +114,7 @@ fn bridge_events(app: AppHandle) {
         | Event::RgbColor(_)
         | Event::ChargeThreshold(_)
         | Event::BootSound(_)
-        | Event::OnBattery(_) => schedule_state_refresh(&app),
+        | Event::OnBattery { .. } => schedule_state_refresh(&app),
         Event::GamesChanged(_) => {
             schedule_state_refresh(&app);
             events::emit_games_changed(&app);
@@ -130,11 +130,7 @@ fn bridge_events(app: AppHandle) {
             );
             events::emit_games_changed(&app);
         }
-        Event::AskDeckyInstall => {
-            show_main_window(&app, None);
-            events::emit_ask_decky_install(&app);
-        }
-        Event::ShowGui => show_main_window(&app, None),
+        Event::AskDeckyInstall | Event::ShowGui => show_main_window(&app, None),
         Event::ApplicationStop => {
             info!(target: LOG, "Application finished");
             std::process::exit(0);
@@ -146,6 +142,11 @@ fn bridge_events(app: AppHandle) {
 /// Initialization sequence, run off the main thread.
 fn initialize(app: AppHandle, exec_path: String, t0: Instant) {
     let mut password = configuration::password();
+    if !password.is_empty() && !Shell::validate_password(&password) {
+        // It was changed: opening the elevated session with it would count as several failed attempts
+        log::warn!(target: LOG, "The stored password is not valid anymore");
+        password.clear();
+    }
     if password.is_empty() {
         let (tx, rx) = channel();
         *PASSWORD_TX.lock().unwrap() = Some(tx);

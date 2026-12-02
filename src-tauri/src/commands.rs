@@ -86,6 +86,7 @@ pub async fn get_state() -> Result<AppState, String> {
             running_games: steam::get().running_games().len() as u32,
             on_battery: hw.on_battery(),
             dev_mode: *constants::DEV_MODE,
+            ask_decky_install: steam::get().should_ask_rccdc(),
         }
     })
     .await
@@ -306,7 +307,7 @@ pub async fn get_fan_curves() -> Result<FanCurves, String> {
 /// `curves`: profile -> fan -> curve
 #[tauri::command]
 pub async fn save_fan_curves(curves: BTreeMap<String, HashMap<String, FanCurveData>>) -> Result<(), String> {
-    blocking(move || performance::get().save_fan_curves(curves)).await
+    blocking(move || performance::get().save_fan_curves(curves)).await?
 }
 
 // ---------------------------------------------------------------------------------------------------------------------

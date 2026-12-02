@@ -5,10 +5,6 @@ import { listen } from "@tauri-apps/api/event";
 import { InitStatus, OpenGameConfig } from "./models";
 
 export class BackendListener {
-	public static onAskDeckyInstall(callback: () => void): () => void {
-	  return BackendListener.inner_listen<undefined>("ask_decky_install", callback);
-	}
-
 	public static onGamesChanged(callback: () => void): () => void {
 	  return BackendListener.inner_listen<undefined>("games_changed", callback);
 	}

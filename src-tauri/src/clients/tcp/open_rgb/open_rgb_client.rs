@@ -121,8 +121,10 @@ impl OpenRgbClient {
         }
     }
 
-    pub fn compatible_devices(&self) -> &[UsbIdentifier] {
-        &self.compatible_devices
+    /// Name OpenRGB gives to a USB device, which differs from the one the device reports. `None` when it isn't
+    /// compatible.
+    pub fn device_name(&self, dev: &UsbIdentifier) -> Option<&str> {
+        self.compatible_devices.iter().find(|d| *d == dev).map(|d| d.name.as_str())
     }
 
     pub fn available_effects(&self) -> Vec<String> {

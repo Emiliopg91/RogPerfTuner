@@ -1,5 +1,15 @@
 import { useEffect, useRef, useState } from "react";
-import { Box, Button, Dialog, DialogActions, DialogContent, DialogTitle, Tab, Tabs } from "@mui/material";
+import {
+    Alert,
+    Box,
+    Button,
+    Dialog,
+    DialogActions,
+    DialogContent,
+    DialogTitle,
+    Tab,
+    Tabs,
+} from "@mui/material";
 
 import { BackendClient } from "@/utils/backend/client";
 import { FanCurveData, FanCurves } from "@/utils/backend/models";
@@ -15,7 +25,10 @@ function cloneCurves(src: FanCurves, pick: "current" | "defaults"): CurveMap {
     for (const [profile, fans] of Object.entries(src.curves)) {
         out[profile] = {};
         for (const [fan, set] of Object.entries(fans)) {
-            out[profile][fan] = { temp: [...set[pick].temp], perc: [...set[pick].perc] };
+            out[profile][fan] = {
+                temp: [...set[pick].temp],
+                perc: [...set[pick].perc],
+            };
         }
     }
     return out;
@@ -24,11 +37,19 @@ function cloneCurves(src: FanCurves, pick: "current" | "defaults"): CurveMap {
 const W = 460;
 const H = 320;
 const PAD = { left: 44, right: 14, top: 14, bottom: 34 };
-const toX = (temp: number) => PAD.left + (temp / 100) * (W - PAD.left - PAD.right);
-const toY = (perc: number) => H - PAD.bottom - (perc / 100) * (H - PAD.top - PAD.bottom);
+const toX = (temp: number) =>
+    PAD.left + (temp / 100) * (W - PAD.left - PAD.right);
+const toY = (perc: number) =>
+    H - PAD.bottom - (perc / 100) * (H - PAD.top - PAD.bottom);
 
 /// Draggable curve chart: each point is limited by its neighbours.
-function CurveChart({ curve, onChange }: { curve: FanCurveData; onChange: (curve: FanCurveData) => void }) {
+function CurveChart({
+    curve,
+    onChange,
+}: {
+    curve: FanCurveData;
+    onChange: (curve: FanCurveData) => void;
+}) {
     const svgRef = useRef<SVGSVGElement>(null);
     const [selected, setSelected] = useState<number | null>(null);
 
@@ -72,14 +93,21 @@ function CurveChart({ curve, onChange }: { curve: FanCurveData; onChange: (curve
     };
 
     const ticks = [0, 20, 40, 60, 80, 100];
-    const path = curve.temp.map((t, i) => `${i === 0 ? "M" : "L"}${toX(t)},${toY(curve.perc[i])}`).join(" ");
+    const path = curve.temp
+        .map((t, i) => `${i === 0 ? "M" : "L"}${toX(t)},${toY(curve.perc[i])}`)
+        .join(" ");
 
     return (
         <Box
             component="svg"
             ref={svgRef}
             viewBox={`0 0 ${W} ${H}`}
-            sx={{ width: "100%", touchAction: "none", userSelect: "none", cursor: selected !== null ? "grabbing" : "default" }}
+            sx={{
+                width: "100%",
+                touchAction: "none",
+                userSelect: "none",
+                cursor: selected !== null ? "grabbing" : "default",
+            }}
             onPointerDown={(e: React.PointerEvent<SVGSVGElement>) => {
                 const { temp, perc } = toValue(e);
                 const idx = closest(temp, perc);
@@ -93,12 +121,38 @@ function CurveChart({ curve, onChange }: { curve: FanCurveData; onChange: (curve
         >
             {ticks.map((v) => (
                 <g key={v}>
-                    <line x1={toX(v)} x2={toX(v)} y1={toY(0)} y2={toY(100)} stroke="#444" strokeWidth={0.5} />
-                    <line x1={toX(0)} x2={toX(100)} y1={toY(v)} y2={toY(v)} stroke="#444" strokeWidth={0.5} />
-                    <text x={toX(v)} y={H - 12} fill="#aaa" fontSize={11} textAnchor="middle">
+                    <line
+                        x1={toX(v)}
+                        x2={toX(v)}
+                        y1={toY(0)}
+                        y2={toY(100)}
+                        stroke="#444"
+                        strokeWidth={0.5}
+                    />
+                    <line
+                        x1={toX(0)}
+                        x2={toX(100)}
+                        y1={toY(v)}
+                        y2={toY(v)}
+                        stroke="#444"
+                        strokeWidth={0.5}
+                    />
+                    <text
+                        x={toX(v)}
+                        y={H - 12}
+                        fill="#aaa"
+                        fontSize={11}
+                        textAnchor="middle"
+                    >
                         {v}c
                     </text>
-                    <text x={PAD.left - 6} y={toY(v) + 4} fill="#aaa" fontSize={11} textAnchor="end">
+                    <text
+                        x={PAD.left - 6}
+                        y={toY(v) + 4}
+                        fill="#aaa"
+                        fontSize={11}
+                        textAnchor="end"
+                    >
                         {v}%
                     </text>
                 </g>
@@ -106,9 +160,20 @@ function CurveChart({ curve, onChange }: { curve: FanCurveData; onChange: (curve
             <path d={path} fill="none" stroke="#d6001c" strokeWidth={2} />
             {curve.temp.map((t, i) => (
                 <g key={i}>
-                    <circle cx={toX(t)} cy={toY(curve.perc[i])} r={selected === i ? 7 : 5} fill="#d6001c" />
+                    <circle
+                        cx={toX(t)}
+                        cy={toY(curve.perc[i])}
+                        r={selected === i ? 7 : 5}
+                        fill="#d6001c"
+                    />
                     {selected === i && (
-                        <text x={toX(t)} y={toY(curve.perc[i]) - 12} fill="#fff" fontSize={11} textAnchor="middle">
+                        <text
+                            x={toX(t)}
+                            y={toY(curve.perc[i]) - 12}
+                            fill="#fff"
+                            fontSize={11}
+                            textAnchor="middle"
+                        >
                             {t}c / {curve.perc[i]}%
                         </text>
                     )}
@@ -126,12 +191,17 @@ export default function FanCurveDialog({ onClose }: { onClose: () => void }) {
     const [profile, setProfile] = useState("performance");
     const [fan, setFan] = useState("");
     const [saving, setSaving] = useState(false);
+    const [error, setError] = useState<string | null>(null);
 
     useEffect(() => {
         BackendClient.getFanCurves().then((d) => {
             setData(d);
             setCurves(cloneCurves(d, "current"));
-            setProfile(PROFILE_ORDER.includes(d.selected_profile) ? d.selected_profile : "performance");
+            setProfile(
+                PROFILE_ORDER.includes(d.selected_profile)
+                    ? d.selected_profile
+                    : "performance",
+            );
             setFan(d.fans[0] ?? "");
         });
     }, []);
@@ -142,9 +212,12 @@ export default function FanCurveDialog({ onClose }: { onClose: () => void }) {
 
     const save = async () => {
         setSaving(true);
-        await BackendClient.saveFanCurves(curves);
+        setError(null);
+        await BackendClient.saveFanCurves(curves).catch((e) =>
+            setError(String(e)),
+        );
         // "Reset" goes back to what was just saved
-        setData(await BackendClient.getFanCurves());
+        await BackendClient.getFanCurves().then(setData).catch(console.error);
         setSaving(false);
     };
 
@@ -154,26 +227,55 @@ export default function FanCurveDialog({ onClose }: { onClose: () => void }) {
         <Dialog open onClose={onClose} fullWidth maxWidth="sm">
             <DialogTitle>{t("edit.fan.profile")}</DialogTitle>
             <DialogContent>
-                <Tabs value={profile} onChange={(_, v) => setProfile(v)} variant="fullWidth">
+                <Tabs
+                    value={profile}
+                    onChange={(_, v) => setProfile(v)}
+                    variant="fullWidth"
+                >
                     {PROFILE_ORDER.filter((p) => curves[p]).map((p) => (
-                        <Tab key={p} value={p} label={t(`label.profile.${p.toUpperCase()}`)} />
+                        <Tab
+                            key={p}
+                            value={p}
+                            label={t(`label.profile.${p.toUpperCase()}`)}
+                        />
                     ))}
                 </Tabs>
-                <Tabs value={fan} onChange={(_, v) => setFan(v)} variant="fullWidth" sx={{ mb: 1 }}>
+                <Tabs
+                    value={fan}
+                    onChange={(_, v) => setFan(v)}
+                    variant="fullWidth"
+                    sx={{ mb: 1 }}
+                >
                     {data.fans.map((f) => (
                         <Tab key={f} value={f} label={f} />
                     ))}
                 </Tabs>
+                {error && (
+                    <Alert severity="error">
+                        {t("fan.curves.not.saved")}: {error}
+                    </Alert>
+                )}
                 {curve && (
                     <CurveChart
                         curve={curve}
-                        onChange={(c) => setCurves({ ...curves, [profile]: { ...curves[profile], [fan]: c } })}
+                        onChange={(c) =>
+                            setCurves({
+                                ...curves,
+                                [profile]: { ...curves[profile], [fan]: c },
+                            })
+                        }
                     />
                 )}
             </DialogContent>
             <DialogActions sx={{ flexWrap: "wrap", gap: 1 }}>
-                <Button onClick={() => setCurves(cloneCurves(data, "current"))}>{t("reset")}</Button>
-                <Button onClick={() => setCurves(cloneCurves(data, "defaults"))}>{t("reset.default")}</Button>
+                <Button onClick={() => setCurves(cloneCurves(data, "current"))}>
+                    {t("reset")}
+                </Button>
+                <Button
+                    onClick={() => setCurves(cloneCurves(data, "defaults"))}
+                >
+                    {t("reset.default")}
+                </Button>
                 <Box sx={{ flexGrow: 1 }} />
                 <Button onClick={onClose}>{t("close")}</Button>
                 <Button variant="contained" disabled={saving} onClick={save}>

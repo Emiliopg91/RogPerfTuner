@@ -2,6 +2,7 @@
 
 // From src-tauri/src/dto/app.rs:33
 export interface AppState {
+  ask_decky_install: boolean;
   autostart: boolean;
   boot_sound: boolean | null;
   brightness: number;

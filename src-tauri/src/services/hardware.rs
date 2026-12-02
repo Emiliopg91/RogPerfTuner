@@ -22,7 +22,7 @@ use crate::{
     },
     features::features,
     models::hardware::{BatteryThreshold, UsbIdentifier},
-    services::configuration,
+    services::{configuration, steam},
     utils::{
         self, constants, elapsed_secs,
         event_bus::{self, Event},
@@ -52,17 +52,8 @@ pub fn get() -> &'static HardwareService {
     &SERVICE
 }
 
-fn device_name(dev: &UsbIdentifier) -> String {
-    OPENRGB
-        .compatible_devices()
-        .iter()
-        .find(|d| *d == dev)
-        .map(|d| d.name.clone())
-        .unwrap_or_default()
-}
-
 fn is_compatible(dev: &UsbIdentifier) -> bool {
-    !device_name(dev).is_empty()
+    OPENRGB.device_name(dev).is_some()
 }
 
 /// Copies the Vulkan/OpenCL ICD files of the GPU so games can be pinned to it.
@@ -170,11 +161,11 @@ impl HardwareService {
         let (current, added, removed) = usb::compare_connected_devs(&previous, &is_compatible);
         if !added.is_empty() {
             info!(target: LOG, "Added compatible device(s):");
-            tabbed(|| added.iter().for_each(|d| info!(target: LOG, "{}", device_name(d))));
+            tabbed(|| added.iter().for_each(|d| info!(target: LOG, "{}", OPENRGB.device_name(d).unwrap_or(&d.name))));
         }
         if !removed.is_empty() {
             info!(target: LOG, "Removed compatible device(s):");
-            tabbed(|| removed.iter().for_each(|d| info!(target: LOG, "{}", device_name(d))));
+            tabbed(|| removed.iter().for_each(|d| info!(target: LOG, "{}", OPENRGB.device_name(d).unwrap_or(&d.name))));
         }
         self.state.lock().unwrap().connected_devices = current;
         if !added.is_empty() {
@@ -186,14 +177,15 @@ impl HardwareService {
 
     fn on_battery_event(&self, on_bat: bool) {
         self.state.lock().unwrap().on_battery = on_bat;
-        self.set_panel_overdrive(false);
+        let gaming = !steam::get().running_games().is_empty();
+        self.set_panel_overdrive(gaming && !on_bat);
         info!(
             target: LOG,
             "AC {}plugged, battery {}engaged",
             if on_bat { "un" } else { "" },
             if on_bat { "" } else { "dis" }
         );
-        tabbed(|| event_bus::emit(Event::OnBattery(on_bat)));
+        tabbed(|| event_bus::emit(Event::OnBattery { on_battery: on_bat, gaming }));
     }
 
     pub fn on_battery(&self) -> bool {

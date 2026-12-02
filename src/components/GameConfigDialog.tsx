@@ -1,10 +1,28 @@
 import { useEffect, useState } from "react";
-import { Box, Button, Dialog, DialogActions, DialogContent, DialogTitle, TextField } from "@mui/material";
+import {
+    Box,
+    Button,
+    Dialog,
+    DialogActions,
+    DialogContent,
+    DialogTitle,
+    TextField,
+} from "@mui/material";
 
 import { BackendClient } from "@/utils/backend/client";
-import { GameConfigDetails, GameConfigEntry, GameSuggestion } from "@/utils/backend/models";
+import {
+    GameConfigDetails,
+    GameConfigEntry,
+    GameSuggestion,
+} from "@/utils/backend/models";
 import { useTranslate } from "@/context/I18nContext";
-import { ConfirmDialog, OptionSelect, Row, Section, capitalize } from "@/components/Common";
+import {
+    ConfirmDialog,
+    OptionSelect,
+    Row,
+    Section,
+    capitalize,
+} from "@/components/Common";
 
 /// Per game configuration. On first run the game is launched afterwards.
 export default function GameConfigDialog({
@@ -30,7 +48,9 @@ export default function GameConfigDialog({
         if (firstRun) {
             BackendClient.getGameSuggestion(id)
                 .then(setSuggestion)
-                .catch((e) => console.error("Error while fetching suggestions", e));
+                .catch((e) =>
+                    console.error("Error while fetching suggestions", e),
+                );
         }
     }, [id, firstRun]);
 
@@ -38,7 +58,8 @@ export default function GameConfigDialog({
         return null;
     }
 
-    const set = (patch: Partial<GameConfigEntry>) => setEntry({ ...entry, ...patch });
+    const set = (patch: Partial<GameConfigEntry>) =>
+        setEntry({ ...entry, ...patch });
 
     const save = async () => {
         await BackendClient.saveGameConfig(id, entry, firstRun);
@@ -56,9 +77,16 @@ export default function GameConfigDialog({
     return (
         <Dialog open onClose={requestClose} fullWidth maxWidth="xs">
             <DialogTitle>{entry.name}</DialogTitle>
-            <DialogContent sx={{ display: "flex", flexDirection: "column", gap: 2 }}>
+            <DialogContent
+                sx={{ display: "flex", flexDirection: "column", gap: 2 }}
+            >
                 {details.banner && (
-                    <Box component="img" src={details.banner} alt="" sx={{ width: "100%", borderRadius: 1 }} />
+                    <Box
+                        component="img"
+                        src={details.banner}
+                        alt=""
+                        sx={{ width: "100%", borderRadius: 1 }}
+                    />
                 )}
 
                 <Section title={t("performance")}>
@@ -67,7 +95,10 @@ export default function GameConfigDialog({
                             value={entry.gpu ?? ""}
                             options={[
                                 { value: "", label: t("label.dgpu.auto") },
-                                ...details.gpus.map((g) => ({ value: g, label: capitalize(g) })),
+                                ...details.gpus.map((g) => ({
+                                    value: g,
+                                    label: capitalize(g),
+                                })),
                             ]}
                             onChange={(gpu) => set({ gpu: gpu || null })}
                         />
@@ -76,7 +107,10 @@ export default function GameConfigDialog({
                         <OptionSelect
                             value={entry.scheduler ?? details.default_scheduler}
                             disabled={details.schedulers.length === 0}
-                            options={details.schedulers.map((s) => ({ value: s, label: capitalize(s) }))}
+                            options={details.schedulers.map((s) => ({
+                                value: s,
+                                label: capitalize(s),
+                            }))}
                             onChange={(scheduler) => set({ scheduler })}
                         />
                     </Row>
@@ -84,7 +118,10 @@ export default function GameConfigDialog({
                         <OptionSelect
                             value={entry.metrics_level}
                             disabled={!details.metrics_enabled}
-                            options={details.metrics_levels.map((l) => ({ value: l, label: t(`label.level.${l}`) }))}
+                            options={details.metrics_levels.map((l) => ({
+                                value: l,
+                                label: t(`label.level.${l}`),
+                            }))}
                             onChange={(metrics_level) => set({ metrics_level })}
                         />
                     </Row>
@@ -95,14 +132,20 @@ export default function GameConfigDialog({
                         <Row label={t("used.device")}>
                             <OptionSelect
                                 value={entry.device}
-                                options={details.devices.map((d) => ({ value: d, label: t(`label.device.${d}`) }))}
+                                options={details.devices.map((d) => ({
+                                    value: d,
+                                    label: t(`label.device.${d}`),
+                                }))}
                                 onChange={(device) => set({ device })}
                             />
                         </Row>
                         <Row label={t("winesync")}>
                             <OptionSelect
                                 value={entry.sync}
-                                options={details.sync_options.map((s) => ({ value: s, label: t(`label.winesync.${s}`) }))}
+                                options={details.sync_options.map((s) => ({
+                                    value: s,
+                                    label: t(`label.winesync.${s}`),
+                                }))}
                                 onChange={(sync) => set({ sync })}
                             />
                         </Row>

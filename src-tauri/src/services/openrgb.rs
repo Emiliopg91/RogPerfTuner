@@ -22,6 +22,8 @@ const LOG: &str = "OpenRgbService";
 
 struct State {
     effect: String,
+    /// The effect is not the one chosen by the user (e.g. while gaming), so it must not be stored
+    temporal: bool,
     brightness: RgbBrightness,
     color: Option<String>,
 }
@@ -38,6 +40,7 @@ static SERVICE: LazyLock<OpenRgbService> = LazyLock::new(|| {
         let service = OpenRgbService {
             state: Mutex::new(State {
                 effect: "Static".into(),
+                temporal: false,
                 brightness: RgbBrightness::Max,
                 color: None,
             }),
@@ -55,21 +58,26 @@ pub fn get() -> &'static OpenRgbService {
 impl OpenRgbService {
     pub fn start(&'static self) {
         event_bus::subscribe(|e| match e {
-            Event::OnBattery(on_bat) => {
-                let s = get().state.lock().unwrap();
-                let brightness = if *on_bat { RgbBrightness::Off } else { s.brightness };
-                OPENRGB.apply_effect(&s.effect, brightness, s.color.as_deref());
-            }
+            Event::OnBattery { on_battery, gaming: false } => get().apply_battery_mode(*on_battery),
             Event::UsbAdded => get().reload(),
             Event::UsbRemoved(devs) => {
                 for dev in devs {
-                    info!(target: LOG, "Disabling {}", dev.name);
-                    OPENRGB.disable_device(&dev.name);
+                    if let Some(name) = OPENRGB.device_name(dev) {
+                        info!(target: LOG, "Disabling {name}");
+                        OPENRGB.disable_device(name);
+                    }
                 }
             }
             Event::ApplicationShutdown => OPENRGB.stop(),
             _ => {}
         });
+    }
+
+    /// Turns the lights off on battery, without changing the chosen brightness.
+    pub fn apply_battery_mode(&self, on_battery: bool) {
+        let s = self.state.lock().unwrap();
+        let brightness = if on_battery { RgbBrightness::Off } else { s.brightness };
+        OPENRGB.apply_effect(&s.effect, brightness, s.color.as_deref());
     }
 
     fn color_for(effect: &str) -> Option<String> {
@@ -83,10 +91,11 @@ impl OpenRgbService {
         {
             let mut s = self.state.lock().unwrap();
             s.effect = effect.clone();
+            s.temporal = false;
             s.brightness = brightness;
             s.color = Self::color_for(&effect);
         }
-        self.apply_aura(false);
+        self.apply_aura();
         let mut s = self.state.lock().unwrap();
         if s.color.is_none() {
             s.color = OPENRGB.color();
@@ -118,20 +127,26 @@ impl OpenRgbService {
         let _guard = self.action.lock().unwrap();
         if self.current_brightness() != brightness {
             self.state.lock().unwrap().brightness = brightness;
-            self.apply_aura(false);
+            self.apply_aura();
             event_bus::emit(Event::RgbBrightness(brightness));
         }
     }
 
     pub fn set_effect(&self, effect: &str, temporal: bool) {
         let _guard = self.action.lock().unwrap();
-        if self.current_effect() != effect {
+        let (current, was_temporal) = {
+            let s = self.state.lock().unwrap();
+            (s.effect.clone(), s.temporal)
+        };
+        // Choosing the effect that is temporarily applied has to store it
+        if current != effect || (was_temporal && !temporal) {
             {
                 let mut s = self.state.lock().unwrap();
                 s.effect = effect.to_string();
+                s.temporal = temporal;
                 s.color = Self::color_for(effect);
             }
-            self.apply_aura(temporal);
+            self.apply_aura();
             {
                 let mut s = self.state.lock().unwrap();
                 if s.color.is_none() {
@@ -148,7 +163,7 @@ impl OpenRgbService {
         let supports = self.state.lock().unwrap().color.is_some();
         if supports {
             self.state.lock().unwrap().color = Some(color.to_string());
-            self.apply_aura(false);
+            self.apply_aura();
             event_bus::emit(Event::RgbColor(OPENRGB.color()));
         }
     }
@@ -159,29 +174,29 @@ impl OpenRgbService {
         tabbed(|| {
             OPENRGB.stop();
             OPENRGB.start();
-            self.apply_aura(false);
+            self.apply_aura();
         });
         info!(target: LOG, "Reloaded after {} seconds", elapsed_secs(t0));
     }
 
-    fn apply_aura(&self, temporal: bool) {
+    fn apply_aura(&self) {
         info!(target: LOG, "Applying aura settings");
         let t0 = Instant::now();
         tabbed(|| {
-            let (effect, brightness, color) = {
+            let (effect, temporal, brightness, color) = {
                 let s = self.state.lock().unwrap();
-                (s.effect.clone(), s.brightness, s.color.clone())
+                (s.effect.clone(), s.temporal, s.brightness, s.color.clone())
             };
             OPENRGB.apply_effect(&effect, brightness, color.as_deref());
-            if !temporal {
-                configuration::update(|c| {
-                    c.aura.brightness = brightness;
+            configuration::update(|c| {
+                c.aura.brightness = brightness;
+                if !temporal {
                     c.aura.last_effect = Some(effect.clone());
-                    if let Some(color) = &color {
-                        c.aura.config.insert(effect.clone(), EffectConfig { color: color.clone() });
-                    }
-                });
-            }
+                }
+                if let Some(color) = &color {
+                    c.aura.config.insert(effect.clone(), EffectConfig { color: color.clone() });
+                }
+            });
         });
         info!(target: LOG, "Aura applied after {} seconds", elapsed_secs(t0));
     }

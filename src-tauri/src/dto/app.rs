@@ -51,4 +51,5 @@ pub struct AppState {
     pub running_games: u32,
     pub on_battery: bool,
     pub dev_mode: bool,
+    pub ask_decky_install: bool,
 }

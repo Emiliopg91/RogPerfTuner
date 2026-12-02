@@ -76,7 +76,8 @@ impl Log for AppLogger {
             "  ".repeat(TABS.with(|t| t.get())),
             record.args()
         );
-        print!("{line}");
+        // `print!` panics when stdout is gone (e.g. the terminal was closed)
+        let _ = std::io::stdout().write_all(line.as_bytes());
         if let Some(file) = &self.file
             && let Ok(mut f) = file.lock()
         {

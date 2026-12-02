@@ -23,11 +23,6 @@ pub fn emit_open_game_config(app: &AppHandle, payload: OpenGameConfig) {
     let _ = app.emit("open_game_config", payload);
 }
 
-/// Asks whether the Decky plugin should be installed.
-pub fn emit_ask_decky_install(app: &AppHandle) {
-    let _ = app.emit("ask_decky_install", ());
-}
-
 /// The list of games changed (a game started or stopped, or a new one was configured).
 pub fn emit_games_changed(app: &AppHandle) {
     let _ = app.emit("games_changed", ());

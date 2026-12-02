@@ -97,11 +97,11 @@ impl PerformanceService {
             if SCHED_BORE.available() && SCHED_BORE.read().map(|v| v.trim() == "1").unwrap_or(false) {
                 default_scheduler = "BORE".into();
             }
-            let mut current_scheduler = configured_sched.unwrap_or_default();
-            if current_scheduler.is_empty() || !available_schedulers.contains(&current_scheduler) {
-                current_scheduler = default_scheduler.clone();
-                configuration::update(|c| c.platform.performance.scheduler = Some(current_scheduler.clone()));
+            if configured_sched.is_none_or(|s| !available_schedulers.contains(&s)) {
+                configuration::update(|c| c.platform.performance.scheduler = Some(default_scheduler.clone()));
             }
+            // The one really running, so `restore` applies the configured one when it's different
+            let current_scheduler = SCXCTL.current().map(|s| capitalize(&s)).unwrap_or_else(|| default_scheduler.clone());
 
             if f.fan_control {
                 Self::init_fan_curves();
@@ -188,9 +188,12 @@ impl PerformanceService {
     /// Hooks the service to the event bus and applies the stored settings.
     pub fn start(&'static self) {
         event_bus::subscribe(|e| match e {
-            Event::OnBattery(on_bat) => {
-                get().state.lock().unwrap().on_battery = *on_bat;
-                get().restore();
+            Event::OnBattery { on_battery, gaming } => {
+                get().state.lock().unwrap().on_battery = *on_battery;
+                // While gaming, the settings are restored when the game stops
+                if !gaming {
+                    get().restore();
+                }
             }
             Event::ApplicationShutdown => {
                 get().set_performance_profile(PerformanceProfile::Performance, true, true, false);
@@ -521,24 +524,28 @@ impl PerformanceService {
     pub fn set_scheduler(&self, scheduler: &str, temporal: bool) {
         info!(target: LOG, "Applying {scheduler} scheduler");
         tabbed(|| {
-            let current = self.current_scheduler();
-            if scheduler == current {
+            let kernel = scheduler == "EEVDF" || scheduler == "BORE";
+            // sched_ext ones also depend on the battery mode: SCXCTL skips them when nothing changes
+            if kernel && scheduler == self.current_scheduler() {
                 info!(target: LOG, "Scheduler already applied");
                 return;
             }
             let t0 = Instant::now();
-            let kernel = |s: &str| s == "EEVDF" || s == "BORE";
-            if kernel(scheduler) && SCXCTL.available() {
+            if kernel && SCXCTL.available() {
                 SCXCTL.stop();
             }
-            if scheduler == "EEVDF" {
-                if SCHED_BORE.available() {
-                    let _ = SCHED_BORE.write("0");
-                }
-            } else if scheduler == "BORE" {
-                let _ = SCHED_BORE.write("1");
+            let applied = if !kernel {
+                SCXCTL.start(&scheduler.to_lowercase(), self.on_battery())
+            } else if SCHED_BORE.available() {
+                SCHED_BORE
+                    .write(if scheduler == "BORE" { "1" } else { "0" })
+                    .inspect_err(|e| error!(target: LOG, "Error applying scheduler: {e}"))
+                    .is_ok()
             } else {
-                SCXCTL.start(&scheduler.to_lowercase(), self.on_battery());
+                scheduler == "EEVDF"
+            };
+            if !applied {
+                return;
             }
             self.state.lock().unwrap().current_scheduler = scheduler.to_string();
             if !temporal {
@@ -620,10 +627,12 @@ impl PerformanceService {
     }
 
     /// profile -> fan -> curve
-    pub fn save_fan_curves(&self, curves: BTreeMap<String, HashMap<String, FanCurveData>>) {
+    /// Curves rejected by asusd are not stored, returning an error
+    pub fn save_fan_curves(&self, curves: BTreeMap<String, HashMap<String, FanCurveData>>) -> Result<(), String> {
         info!(target: LOG, "Saving curves");
         let stored = configuration::read(|c| c.platform.curves.clone());
         let mut changed: Vec<(String, String, String)> = vec![];
+        let mut rejected: Vec<String> = vec![];
         tabbed(|| {
             for (profile, curves) in &curves {
                 info!(target: LOG, "Saving curves for {}", profile.to_uppercase());
@@ -636,8 +645,13 @@ impl PerformanceService {
                             continue;
                         }
                         info!(target: LOG, "{fan}: {data}");
-                        let _ = ASUSCTL.set_fan_curve_string_data(platform, fan, &data);
-                        changed.push((profile.clone(), fan.clone(), data));
+                        match ASUSCTL.save_fan_curve(platform, fan, curve) {
+                            Ok(()) => changed.push((profile.clone(), fan.clone(), data)),
+                            Err(e) => {
+                                error!(target: LOG, "Error saving curve: {e}");
+                                rejected.push(format!("{profile}/{fan}"));
+                            }
+                        }
                     }
                 });
             }
@@ -648,11 +662,11 @@ impl PerformanceService {
                 c.platform.curves.entry(profile).or_default().entry(fan).or_default().current = data;
             }
         });
-        info!(target: LOG, "Fan curved updated succesfully");
         info!(target: LOG, "Applying curve");
         let actual = *self.actual_profile.lock().unwrap();
         tabbed(|| self.set_fan_curves(actual));
         info!(target: LOG, "Curve applied");
+        if rejected.is_empty() { Ok(()) } else { Err(rejected.join(", ")) }
     }
 
     fn set_fan_curves(&self, profile: PerformanceProfile) {

@@ -114,11 +114,11 @@ impl SteamService {
     fn on_disconnect(&self) {
         info!(target: LOG, "Disconnected from Steam");
         tabbed(|| {
-            let had_games = !self.running_games.lock().unwrap().is_empty();
-            if had_games {
+            // Cleared first: battery changes don't restore the desktop settings while there are games
+            let games = std::mem::take(&mut *self.running_games.lock().unwrap());
+            if !games.is_empty() {
                 performance::get().restore();
-                openrgb::get().restore_aura();
-                self.running_games.lock().unwrap().clear();
+                Self::restore_aura();
                 event_bus::emit(Event::GamesChanged(0));
             }
         });
@@ -176,9 +176,10 @@ impl SteamService {
         tabbed(|| {
             if stopped.scheduler.is_some() {
                 let sched = self.running_games.lock().unwrap().values().find_map(|g| g.scheduler.clone());
-                let perf = performance::get();
-                let target = sched.clone().unwrap_or_else(|| perf.current_scheduler());
-                perf.set_scheduler(&target, sched.is_some());
+                // Without other games asking for one, the stored scheduler is restored below
+                if let Some(sched) = sched {
+                    performance::get().set_scheduler(&sched, true);
+                }
             }
             self.set_profile_for_games(false);
             event_bus::emit(Event::GamesChanged(self.running_games.lock().unwrap().len()));
@@ -201,8 +202,16 @@ impl SteamService {
             perf.set_scheduler(&sched, true);
         } else if !on_connect {
             hardware::get().set_panel_overdrive(false);
-            openrgb::get().restore_aura();
+            Self::restore_aura();
             perf.restore();
+        }
+    }
+
+    fn restore_aura() {
+        openrgb::get().restore_aura();
+        // Battery changes are ignored by the lights while gaming
+        if hardware::get().on_battery() {
+            openrgb::get().apply_battery_mode(true);
         }
     }
 
@@ -372,19 +381,18 @@ impl SteamService {
     }
 
     /// Installs/updates the Decky plugin. On first install the GUI asks the user first
-    /// (`Event` -> `answer_decky_install` command -> `install_rccdc(true)`).
+    /// (`AppState::ask_decky_install` -> `answer_decky_install` command -> `install_rccdc(true)`).
     pub fn install_rccdc(&self, accepted: bool) {
         if !utils::files::exists(&constants::DECKY_SERVICE_PATH) {
             warn!(target: LOG, "No Decky installation found, skipping plugin installation");
             return;
         }
         if !utils::files::exists(&constants::RCCDC_PATH) {
-            let asked = configuration::read(|c| c.application.asked_install_rccdc);
             if accepted || *constants::DEV_MODE {
                 info!(target: LOG, "Installing plugin for first time");
                 tabbed(Self::copy_plugin);
                 configuration::update(|c| c.application.asked_install_rccdc = true);
-            } else if !asked {
+            } else if self.should_ask_rccdc() {
                 event_bus::emit(Event::AskDeckyInstall);
             }
         } else {
@@ -396,6 +404,14 @@ impl SteamService {
             }
             configuration::update(|c| c.application.asked_install_rccdc = true);
         }
+    }
+
+    /// Whether the GUI has to ask the user about installing the Decky plugin.
+    pub fn should_ask_rccdc(&self) -> bool {
+        !*constants::DEV_MODE
+            && !configuration::read(|c| c.application.asked_install_rccdc)
+            && utils::files::exists(&constants::DECKY_SERVICE_PATH)
+            && !utils::files::exists(&constants::RCCDC_PATH)
     }
 
     pub fn decline_rccdc(&self) {

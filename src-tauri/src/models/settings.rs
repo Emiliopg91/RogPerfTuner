@@ -35,6 +35,7 @@ pub struct EffectConfig {
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 #[serde(default)]
 pub struct Aura {
+    #[serde(deserialize_with = "lenient::number_or_default")]
     pub brightness: RgbBrightness,
     #[serde(skip_serializing_if = "BTreeMap::is_empty")]
     pub config: BTreeMap<String, EffectConfig>,
@@ -87,6 +88,7 @@ impl Default for Performance {
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase", default)]
 pub struct Platform {
+    #[serde(deserialize_with = "lenient::number_or_default")]
     pub charge_limit: BatteryThreshold,
     /// profile -> fan -> curve
     #[serde(skip_serializing_if = "BTreeMap::is_empty")]
@@ -382,6 +384,15 @@ platform:
         assert!(!out.contains("proton: true"), "{out}");
         // noyalib quotes integer keys; yaml-cpp still reads them as numbers
         assert!(out.contains("1030300"), "{out}");
+    }
+
+    #[test]
+    fn unsupported_numbers_keep_the_rest() {
+        let yaml = SAMPLE.replace("chargeLimit: 75", "chargeLimit: 80").replace("brightness: 100", "brightness: -5");
+        let cfg: RootConfig = noyalib::from_str(&yaml).unwrap();
+        assert_eq!(cfg.platform.charge_limit, BatteryThreshold::Ct100);
+        assert_eq!(cfg.aura.brightness, RgbBrightness::Max);
+        assert_eq!(cfg.games.len(), 3);
     }
 
     /// Parses the real user configuration without modifying it: `cargo test -- --ignored`

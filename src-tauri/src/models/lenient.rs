@@ -57,6 +57,18 @@ pub fn opt_string<'de, D: Deserializer<'de>>(d: D) -> Result<Option<String>, D::
     Ok(Option::<LenientString>::deserialize(d)?.map(|s| s.0))
 }
 
+/// Number backed enum, falling back to its default on unsupported values.
+pub fn number_or_default<'de, D, T>(d: D) -> Result<T, D::Error>
+where
+    D: Deserializer<'de>,
+    T: TryFrom<u32> + Default,
+{
+    Ok(Option::<i64>::deserialize(d)?
+        .and_then(|v| u32::try_from(v).ok())
+        .and_then(|v| T::try_from(v).ok())
+        .unwrap_or_default())
+}
+
 pub fn string_map<'de, D: Deserializer<'de>>(d: D) -> Result<HashMap<String, String>, D::Error> {
     Ok(Option::<HashMap<LenientString, LenientString>>::deserialize(d)?
         .unwrap_or_default()

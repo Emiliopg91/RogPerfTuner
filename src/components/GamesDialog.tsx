@@ -50,7 +50,10 @@ export default function GamesDialog({
         <Dialog open={open} onClose={onClose} fullWidth maxWidth="sm">
             <DialogTitle sx={{ pr: 6 }}>
                 {t("game.performance.configuration")}
-                <IconButton onClick={onClose} sx={{ position: "absolute", right: 8, top: 8 }}>
+                <IconButton
+                    onClick={onClose}
+                    sx={{ position: "absolute", right: 8, top: 8 }}
+                >
                     <CloseIcon />
                 </IconButton>
             </DialogTitle>
@@ -59,33 +62,47 @@ export default function GamesDialog({
                     <TableHead>
                         <TableRow>
                             <TableCell>{t("game.title")}</TableCell>
-                            <TableCell align="right">{t("configuration")}</TableCell>
+                            <TableCell align="right">
+                                {t("configuration")}
+                            </TableCell>
                         </TableRow>
                     </TableHead>
                     <TableBody>
                         {games.map((g) => (
                             <TableRow key={g.id}>
                                 <TableCell>
-                                    <Tooltip title={String(g.id)} placement="bottom-start">
+                                    <Tooltip
+                                        title={String(g.id)}
+                                        placement="bottom-start"
+                                    >
                                         <Typography
                                             component="span"
                                             sx={{
                                                 display: "flex",
                                                 alignItems: "center",
                                                 gap: 1,
-                                                color: g.running ? "success.main" : undefined,
+                                                color: g.running
+                                                    ? "success.main"
+                                                    : undefined,
                                             }}
                                         >
-                                            <Avatar src={g.icon ?? undefined} variant="rounded" sx={{ width: 24, height: 24 }}>
+                                            <Avatar
+                                                src={g.icon ?? undefined}
+                                                variant="rounded"
+                                                sx={{ width: 24, height: 24 }}
+                                            >
                                                 <SportsEsportsIcon fontSize="small" />
                                             </Avatar>
                                             {g.name}
-                                            {g.running && ` (${t("running")}...)`}
+                                            {g.running &&
+                                                ` (${t("running")}...)`}
                                         </Typography>
                                     </Tooltip>
                                 </TableCell>
                                 <TableCell align="right">
-                                    <Button onClick={() => onEdit(g.id)}>{t("edit")}</Button>
+                                    <Button onClick={() => onEdit(g.id)}>
+                                        {t("edit")}
+                                    </Button>
                                 </TableCell>
                             </TableRow>
                         ))}

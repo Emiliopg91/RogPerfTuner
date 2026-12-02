@@ -17,9 +17,9 @@
         "label": "main",
         "title": "RogPerfTuner",
         "width": 460,
-        "height": 820,
-        "minWidth": 420,
-        "minHeight": 600,
+        "height": 670,
+        "minWidth": 460,
+        "minHeight": 670,
         "visible": false,
         "resizable": true,
         "center": true

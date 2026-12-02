@@ -15,11 +15,33 @@ import {
 
 import { useTranslate } from "@/context/I18nContext";
 
-/// Titled group of settings (QGroupBox)
-export function Section({ title, children }: { title: string; children: ReactNode }) {
+/// Titled group of settings (QGroupBox + QFormLayout): rows share the label column, any other child spans
+/// the whole width
+export function Section({
+    title,
+    children,
+}: {
+    title: string;
+    children: ReactNode;
+}) {
     return (
-        <Paper variant="outlined" sx={{ p: 2, display: "flex", flexDirection: "column", gap: 1.5 }}>
-            <Typography variant="subtitle2" color="primary">
+        <Paper
+            variant="outlined"
+            sx={{
+                px: 1.5,
+                pt: 1,
+                pb: 1.5,
+                display: "grid",
+                gridTemplateColumns: "max-content minmax(0, 1fr)",
+                alignItems: "center",
+                columnGap: 1,
+                rowGap: 1,
+                "& > :not(.form-label):not(.form-field)": {
+                    gridColumn: "1 / -1",
+                },
+            }}
+        >
+            <Typography sx={{ textAlign: "center", mb: 0.5 }}>
                 {title}
             </Typography>
             {children}
@@ -28,12 +50,30 @@ export function Section({ title, children }: { title: string; children: ReactNod
 }
 
 /// Label + control row (QFormLayout row)
-export function Row({ label, children }: { label: string; children: ReactNode }) {
+export function Row({
+    label,
+    children,
+}: {
+    label: string;
+    children: ReactNode;
+}) {
     return (
-        <Box sx={{ display: "grid", gridTemplateColumns: "40% 60%", alignItems: "center", gap: 1 }}>
-            <Typography variant="body2">{label}:</Typography>
-            <Box sx={{ display: "flex", gap: 1, alignItems: "center", minWidth: 0 }}>{children}</Box>
-        </Box>
+        <>
+            <Typography className="form-label" sx={{ textAlign: "right" }}>
+                {label}:
+            </Typography>
+            <Box
+                className="form-field"
+                sx={{
+                    display: "flex",
+                    gap: 1,
+                    alignItems: "center",
+                    minWidth: 0,
+                }}
+            >
+                {children}
+            </Box>
+        </>
     );
 }
 
@@ -60,7 +100,9 @@ export function OptionSelect<T extends string | number>({
             disabled={disabled}
             onChange={(e) => {
                 const raw = e.target.value as T;
-                const opt = options.find((o) => String(o.value) === String(raw));
+                const opt = options.find(
+                    (o) => String(o.value) === String(raw),
+                );
                 if (opt) {
                     onChange(opt.value);
                 }
@@ -96,7 +138,11 @@ export function ConfirmDialog({
             </DialogContent>
             <DialogActions>
                 <Button onClick={() => onAnswer(false)}>{t("cancel")}</Button>
-                <Button variant="contained" onClick={() => onAnswer(true)} autoFocus>
+                <Button
+                    variant="contained"
+                    onClick={() => onAnswer(true)}
+                    autoFocus
+                >
                     {t("accept")}
                 </Button>
             </DialogActions>

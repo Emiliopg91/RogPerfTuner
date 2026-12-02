@@ -422,3 +422,7 @@ default:
   en: default
   es: Predeterminado
   de: Standard
+fan.curves.not.saved:
+  en: Curves not saved
+  es: Curvas no guardadas
+  de: Kurven nicht gespeichert

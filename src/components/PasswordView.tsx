@@ -22,10 +22,21 @@ export default function PasswordView() {
     };
 
     return (
-        <Box sx={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 2, p: 4, pt: 8 }}>
+        <Box
+            sx={{
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                gap: 2,
+                p: 4,
+                pt: 8,
+            }}
+        >
             <img src="/icon.svg" width={120} alt="" />
             <Typography variant="h6">{t("authentication.required")}</Typography>
-            {failed && <Alert severity="error">{t("authentication.failed")}</Alert>}
+            {failed && (
+                <Alert severity="error">{t("authentication.failed")}</Alert>
+            )}
             <TextField
                 type="password"
                 autoFocus
@@ -36,10 +47,16 @@ export default function PasswordView() {
                 onKeyDown={(e) => e.key === "Enter" && password && submit()}
             />
             <Box sx={{ display: "flex", gap: 1 }}>
-                <Button variant="contained" disabled={!password || busy} onClick={submit}>
+                <Button
+                    variant="contained"
+                    disabled={!password || busy}
+                    onClick={submit}
+                >
                     {t("accept")}
                 </Button>
-                <Button onClick={() => BackendClient.quit()}>{t("cancel")}</Button>
+                <Button onClick={() => BackendClient.quit()}>
+                    {t("cancel")}
+                </Button>
             </Box>
         </Box>
     );

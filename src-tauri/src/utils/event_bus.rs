@@ -18,8 +18,8 @@ pub enum Event {
     DeviceChanged,
     UsbAdded,
     UsbRemoved(Vec<UsbIdentifier>),
-    /// Battery mode as seen by the rest of the services (muted while gaming)
-    OnBattery(bool),
+    /// Battery mode as seen by the rest of the services, which keep the gaming settings while `gaming`
+    OnBattery { on_battery: bool, gaming: bool },
     /// Raw battery status from the polling client
     BatteryStatus(bool),
     ChargeThreshold(BatteryThreshold),
@@ -38,7 +38,7 @@ pub enum Event {
     /// Asks the GUI to show the game configuration dialog
     OpenGameConfig { gid: u32, first_run: bool },
     ShowGui,
-    /// Asks the GUI whether the Decky plugin should be installed
+    /// Shows the GUI, which asks whether the Decky plugin should be installed (`AppState::ask_decky_install`)
     AskDeckyInstall,
 }
 

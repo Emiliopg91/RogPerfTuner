@@ -3,7 +3,7 @@
 use std::{collections::HashMap, sync::LazyLock};
 
 use crate::{
-    clients::{ClientResult, shell::CmdClient},
+    clients::{ClientError, ClientResult, shell::CmdClient},
     models::{hardware::FanCurveData, performance::PlatformProfile},
 };
 
@@ -56,11 +56,20 @@ impl AsusCtlClient {
             .map(|_| ())
     }
 
+    /// Sets a curve and reads it back, as asusctl may exit successfully even if asusd rejects it.
+    pub fn save_fan_curve(&self, profile: PlatformProfile, fan: &str, curve: &FanCurveData) -> ClientResult<()> {
+        self.set_fan_curve_string_data(profile, fan, &curve.to_data())?;
+        match self.fan_curve_data(profile)?.get(fan) {
+            Some(live) if live.approx_eq(curve) => Ok(()),
+            _ => Err(ClientError::Parse(curve.to_data())),
+        }
+    }
+
     pub fn set_fan_curve_string_data(&self, profile: PlatformProfile, fan: &str, data: &str) -> ClientResult<()> {
         self.cmd
             .run(
                 &format!("fan-curve --mod-profile {} --fan {fan} --data {data}", profile.format_value()),
-                false,
+                true,
                 false,
             )
             .map(|_| ())

@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Box, Button, CircularProgress, Typography } from "@mui/material";
+import { listen } from "@tauri-apps/api/event";
 
 import { BackendClient } from "@/utils/backend/client";
-import { BackendListener } from "@/utils/backend/listener";
 import { Bootstrap, InitStatus } from "@/utils/backend/models";
 import { I18nContext, buildTranslator } from "@/context/I18nContext";
 import PasswordView from "@/components/PasswordView";
@@ -14,12 +14,28 @@ export default function App() {
     const [status, setStatus] = useState<InitStatus>(InitStatus.Loading);
 
     useEffect(() => {
-        BackendClient.getBootstrap().then((b) => {
-            setBootstrap(b);
-            setStatus(b.status);
-            document.documentElement.lang = b.language;
+        let updated = false;
+        // `listen` is used directly to know when it's registered: a status change between reading the
+        // bootstrap and listening would be lost
+        const unlisten = listen<InitStatus>("status_changed", (event) => {
+            updated = true;
+            setStatus(event.payload);
         });
-        return BackendListener.onStatusChanged(setStatus);
+        unlisten
+            .catch(console.error)
+            .then(() => BackendClient.getBootstrap())
+            .then((b) => {
+                setBootstrap(b);
+                // Events are newer than the bootstrap
+                if (!updated) {
+                    setStatus(b.status);
+                }
+                document.documentElement.lang = b.language;
+            })
+            .catch(console.error);
+        return () => {
+            unlisten.then((fn) => fn()).catch(console.error);
+        };
     }, []);
 
     if (!bootstrap) {
@@ -38,17 +54,29 @@ export default function App() {
                     <Typography variant="h6" gutterBottom>
                         Missing module
                     </Typography>
-                    <Typography gutterBottom>Required Asus-Armoury module not loaded in kernel.</Typography>
-                    <Button onClick={() => BackendClient.quit()}>{t("close")}</Button>
+                    <Typography gutterBottom>
+                        Required Asus-Armoury module not loaded in kernel.
+                    </Typography>
+                    <Button onClick={() => BackendClient.quit()}>
+                        {t("close")}
+                    </Button>
                 </Box>
             );
             break;
         case InitStatus.Ready:
-            content = <MainView appName={bootstrap.app_name} version={bootstrap.version} />;
+            content = <MainView />;
             break;
         default:
             content = (
-                <Box sx={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 2, pt: 12 }}>
+                <Box
+                    sx={{
+                        display: "flex",
+                        flexDirection: "column",
+                        alignItems: "center",
+                        gap: 2,
+                        pt: 12,
+                    }}
+                >
                     <img src="/icon.svg" width={120} alt="" />
                     <CircularProgress />
                     <Typography>{t("initializing")}</Typography>
