@@ -1,7 +1,7 @@
 {
   "name": "rog-perf-tuner",
   "private": true,
-  "version": "4.14.10",
+  "version": "5.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",

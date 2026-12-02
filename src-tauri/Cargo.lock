@@ -3045,7 +3045,7 @@ dependencies = [
 
 [[package]]
 name = "rog-perf-tuner"
-version = "4.14.10"
+version = "5.0.0"
 dependencies = [
  "chrono",
  "glob",
