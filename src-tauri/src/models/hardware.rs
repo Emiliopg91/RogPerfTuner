@@ -113,6 +113,21 @@ pub struct UsbIdentifier {
     pub name: String,
 }
 
+impl UsbIdentifier {
+    /// Vendor and product as numbers
+    pub fn ids(&self) -> Option<(u16, u16)> {
+        let parse = |id: &str| u16::from_str_radix(id, 16).ok();
+        Some((parse(&self.id_vendor)?, parse(&self.id_product)?))
+    }
+
+    /// Commercial name of the devices with lights, which differs from the one they report. `None` if they aren't
+    /// supported.
+    pub fn rgb_device_name(&self) -> Option<&'static str> {
+        let (vendor, product) = self.ids()?;
+        rog_rgb::device_name(vendor, product)
+    }
+}
+
 impl PartialEq for UsbIdentifier {
     fn eq(&self, other: &Self) -> bool {
         self.id_vendor == other.id_vendor && self.id_product == other.id_product

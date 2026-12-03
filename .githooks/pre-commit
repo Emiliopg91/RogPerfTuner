@@ -2,7 +2,7 @@
 set -e
 
 if [ "$(git rev-parse --abbrev-ref HEAD)" = "main" ]; then
-    if grep -R -nP --exclude-dir={node_modules,target,backend} '//\s*TODO:' src src-tauri/src > /tmp/todos.txt; then
+    if grep -R -nP --exclude-dir={node_modules,target,backend} '//\s*TODO:' src src-tauri/src rog-rgb/src > /tmp/todos.txt; then
         sed 's/^\([^:]*:[^:]*\):/  \1\n    /' /tmp/todos.txt
         echo "❌ Pending TODOs found in code"
         exit 1

@@ -19,9 +19,11 @@ lint: node_modules
 	@echo "Linting frontend"
 	@pnpm lint
 	@echo "Linting backend"
+	@cd rog-rgb && cargo clippy --all-targets
 	@cd src-tauri && cargo clippy --all-targets
 
 test:
+	@cd rog-rgb && cargo test --lib
 	@cd src-tauri && cargo test --lib
 
 clean:

@@ -40,7 +40,7 @@ export interface BrightnessOption {
   value: number;
 }
 
-// From src-tauri/src/models/hardware.rs:128
+// From src-tauri/src/models/hardware.rs:143
 export interface FanCurveData {
   perc: number[];
   temp: number[];

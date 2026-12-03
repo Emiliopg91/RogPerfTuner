@@ -1,0 +1,48 @@
+//! Zones of the mice and how they map to the physical LEDs.
+//!
+//! Extracted from OpenRGB (<https://openrgb.org>, GPL-2.0-or-later).
+
+use super::{MouseLayout, MouseZone::*};
+
+pub static MICE: &[MouseLayout] = &[
+    MouseLayout { pid: 0x1845, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1846, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1847, brightness: 4, zones: &[Logo], direct: &[] },
+    MouseLayout { pid: 0x1877, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1898, brightness: 4, zones: &[Logo], direct: &[] },
+    MouseLayout { pid: 0x189E, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x18A0, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x18B1, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x18CD, brightness: 4, zones: &[ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x18DD, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x18E1, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x18E3, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x18E5, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1906, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1908, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1910, brightness: 4, zones: &[Logo], direct: &[] },
+    MouseLayout { pid: 0x1947, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x1949, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x1956, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1958, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x195C, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x195E, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x1960, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x1962, brightness: 4, zones: &[Logo, ScrollWheel], direct: &[] },
+    MouseLayout { pid: 0x1977, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[0, 1, 2, 2, 2] },
+    MouseLayout { pid: 0x1979, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[0, 1, 2, 2, 2] },
+    MouseLayout { pid: 0x197B, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x197D, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x197F, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1981, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x19D2, brightness: 4, zones: &[Logo, ScrollWheel, Underglow], direct: &[] },
+    MouseLayout { pid: 0x1A18, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[2, 2, 2, 2, 2, 2, 2, 0, 1] },
+    MouseLayout { pid: 0x1A1A, brightness: 100, zones: &[Logo, ScrollWheel, Underglow], direct: &[2, 2, 2, 2, 2, 2, 2, 0, 1] },
+    MouseLayout { pid: 0x1A66, brightness: 100, zones: &[Logo], direct: &[0] },
+    MouseLayout { pid: 0x1A68, brightness: 100, zones: &[Logo], direct: &[0] },
+    MouseLayout { pid: 0x1A70, brightness: 100, zones: &[Logo], direct: &[0] },
+    MouseLayout { pid: 0x1A72, brightness: 100, zones: &[Logo], direct: &[0] },
+    MouseLayout { pid: 0x1A88, brightness: 100, zones: &[Logo, ScrollWheel], direct: &[0, 1] },
+    MouseLayout { pid: 0x1A9B, brightness: 100, zones: &[Logo], direct: &[] },
+    MouseLayout { pid: 0xFFFF, brightness: 100, zones: &[Dock], direct: &[] },
+];

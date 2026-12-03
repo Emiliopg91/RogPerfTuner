@@ -19,7 +19,7 @@ use crate::{
         settings::{ComputerType, GameEntry, MangoHudLevel, WineSyncOption},
         steam::{SemanticVersion, SteamGameConfig},
     },
-    services::{configuration, hardware, openrgb, performance},
+    services::{configuration, hardware, performance, rgb},
     utils::{
         self, constants,
         event_bus::{self, Event},
@@ -191,7 +191,7 @@ impl SteamService {
         let perf = performance::get();
         if !running.is_empty() {
             hardware::get().set_panel_overdrive(true);
-            openrgb::get().set_effect("Gaming", true);
+            rgb::get().set_effect("Gaming", true);
             perf.set_performance_profile(PerformanceProfile::Performance, true, true, true);
             let current = perf.current_scheduler();
             let sched = running
@@ -208,10 +208,10 @@ impl SteamService {
     }
 
     fn restore_aura() {
-        openrgb::get().restore_aura();
+        rgb::get().restore_aura();
         // Battery changes are ignored by the lights while gaming
         if hardware::get().on_battery() {
-            openrgb::get().apply_battery_mode(true);
+            rgb::get().apply_battery_mode(true);
         }
     }
 

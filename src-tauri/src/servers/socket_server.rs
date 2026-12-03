@@ -11,7 +11,7 @@ use log::{error, info};
 
 use crate::{
     models::socket::{UnixMessage, read_frame, str_value, value_to_string, write_frame},
-    services::{openrgb, performance, steam},
+    services::{performance, rgb, steam},
     utils::{
         constants,
         event_bus::{self, Event},
@@ -82,9 +82,9 @@ fn handle_request(req: UnixMessage) -> UnixMessage {
         ..req.clone()
     };
     match req.name.as_str() {
-        constants::NEXT_EFF => res.data.push(str_value(&openrgb::get().next_effect())),
-        constants::INC_BRIGHT => res.data.push(str_value(openrgb::get().increase_brightness().name())),
-        constants::DEC_BRIGHT => res.data.push(str_value(openrgb::get().decrease_brightness().name())),
+        constants::NEXT_EFF => res.data.push(str_value(&rgb::get().next_effect())),
+        constants::INC_BRIGHT => res.data.push(str_value(rgb::get().increase_brightness().name())),
+        constants::DEC_BRIGHT => res.data.push(str_value(rgb::get().decrease_brightness().name())),
         constants::PERF_PROF => res.data.push(str_value(performance::get().next_performance_profile().name())),
         constants::SHOW_GUI => event_bus::emit(Event::ShowGui),
         constants::GAME_CFG => {

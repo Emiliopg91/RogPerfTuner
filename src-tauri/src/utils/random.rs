@@ -1,4 +1,4 @@
-//! Random numbers (SplitMix64, enough for lighting effects and ids).
+//! Random numbers (SplitMix64, enough for ids).
 
 use std::{
     sync::atomic::{AtomicU64, Ordering},
@@ -7,7 +7,7 @@ use std::{
 
 static SEED: AtomicU64 = AtomicU64::new(0);
 
-pub fn random_u64() -> u64 {
+fn random_u64() -> u64 {
     if SEED.load(Ordering::Relaxed) == 0 {
         let now = SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_nanos() as u64;
         let _ = SEED.compare_exchange(0, now | 1, Ordering::SeqCst, Ordering::SeqCst);
@@ -16,18 +16,6 @@ pub fn random_u64() -> u64 {
     z = (z ^ (z >> 30)).wrapping_mul(0xBF58_476D_1CE4_E5B9);
     z = (z ^ (z >> 27)).wrapping_mul(0x94D0_49BB_1331_11EB);
     z ^ (z >> 31)
-}
-
-/// Random integer in `[min, max]` (inclusive).
-pub fn random_range(min: i64, max: i64) -> i64 {
-    if max <= min {
-        return min;
-    }
-    min + (random_u64() % ((max - min + 1) as u64)) as i64
-}
-
-pub fn random_f64() -> f64 {
-    (random_u64() >> 11) as f64 / (1u64 << 53) as f64
 }
 
 pub fn uuid_v4() -> String {

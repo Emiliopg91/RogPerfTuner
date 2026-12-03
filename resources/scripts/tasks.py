@@ -11,8 +11,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 SUBMODULE_DIR = ROOT / "submodules"
-PATCH_DIR = SUBMODULE_DIR / "patches"
-OPENRGB_DIR = SUBMODULE_DIR / "OpenRGB"
 RCCDC_DIR = SUBMODULE_DIR / "RccDeckyCompanion"
 ASSETS_DIR = ROOT / "build" / "assets"
 
@@ -30,46 +28,6 @@ def banner(text):
 
 
 # ---------------- assets ----------------
-
-
-def patch():
-    for patch_file in sorted(PATCH_DIR.glob("*.diff")):
-        applied = patch_file.with_suffix(".diff.applied")
-        submodule_path = SUBMODULE_DIR / patch_file.stem
-        if applied.exists() or not submodule_path.exists():
-            continue
-        banner(f"Applying patch to {patch_file.stem}")
-        run(
-            ["git", "apply", "--whitespace=nowarn", f"../patches/{patch_file.name}"],
-            cwd=submodule_path,
-        )
-        applied.touch()
-
-
-def link_openrgb_json():
-    """The patched OpenRGB build expects `nlohmann-json/include`: point it to OpenRGB's own copy."""
-    link_dir = OPENRGB_DIR / "nlohmann-json"
-    if link_dir.is_symlink():
-        # Old layout: link to the removed nlohmann-json submodule
-        link_dir.unlink()
-    if not (link_dir / "include").exists():
-        link_dir.mkdir(exist_ok=True)
-        (link_dir / "include").symlink_to("../dependencies/json")
-
-
-def build_openrgb():
-    target = ASSETS_DIR / "OpenRGB"
-    if target.exists():
-        return
-    banner("Compiling OpenRGB")
-    link_openrgb_json()
-    if not (OPENRGB_DIR / "build").exists():
-        (OPENRGB_DIR / "configure.sh").chmod(0o755)
-        run(["./configure.sh"], cwd=OPENRGB_DIR)
-    run(["./build.sh"], cwd=OPENRGB_DIR)
-    target.mkdir(parents=True)
-    shutil.copy(OPENRGB_DIR / "build/OpenRGB", target / "openrgb")
-    shutil.copy(OPENRGB_DIR / "60-openrgb.rules", target / "60-openrgb.rules")
 
 
 def build_rccdc():
@@ -93,14 +51,13 @@ def build_rccdc():
 
 def assets():
     """Everything the app loads from build/assets (/usr/share/rog-perf-tuner once installed)."""
-    patch()
-    link_openrgb_json()
-    build_openrgb()
     build_rccdc()
     shutil.copytree(ROOT / "resources/icons", ASSETS_DIR / "icons", dirs_exist_ok=True)
     shutil.copy(ROOT / "resources/suggestions.yaml", ASSETS_DIR / "suggestions.yaml")
     shutil.copy(ROOT / "resources/dev-mode.sh", ASSETS_DIR / "dev-mode.sh")
     (ASSETS_DIR / "dev-mode.sh").chmod(0o755)
+    # Left by the versions that bundled OpenRGB
+    shutil.rmtree(ASSETS_DIR / "OpenRGB", ignore_errors=True)
 
 
 # ---------------- clean ----------------
@@ -108,14 +65,9 @@ def assets():
 
 def clean():
     banner("Cleaning workspace")
-    for d in ["build", "dist", "node_modules", "src-tauri/target"]:
+    for d in ["build", "dist", "node_modules", "src-tauri/target", "rog-rgb/target"]:
         shutil.rmtree(ROOT / d, ignore_errors=True)
-    for p in PATCH_DIR.glob("*.applied"):
-        p.unlink()
-    # Only inside initialized submodules: otherwise git would act on the main repository
-    if (OPENRGB_DIR / ".git").exists():
-        run(["git", "reset", "--hard"], cwd=OPENRGB_DIR)
-        run(["git", "clean", "-fdx"], cwd=OPENRGB_DIR)
+    # Only if the submodule is initialized: otherwise git would act on the main repository
     if (RCCDC_DIR / ".git").exists():
         run(["git", "reset", "--hard"], cwd=RCCDC_DIR)
 

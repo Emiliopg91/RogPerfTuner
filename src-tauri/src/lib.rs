@@ -9,6 +9,7 @@ mod servers;
 mod services;
 mod tray;
 mod utils;
+mod windows;
 
 use std::{
     sync::{
@@ -24,14 +25,15 @@ use log::{error, info};
 use tauri::{AppHandle, Manager, RunEvent, WindowEvent};
 
 use crate::{
-    clients::file::proc_modules_client::is_module_loaded,
+    clients::{dbus::notifications_client::TOASTER, file::proc_modules_client::is_module_loaded},
     dto::{app::InitStatus, games::OpenGameConfig},
-    services::{application, configuration, hardware, openrgb, performance, steam},
+    services::{application, configuration, hardware, performance, rgb, steam},
     utils::{
         constants, elapsed_secs,
         event_bus::{self, Event},
         logger::{self, tabbed},
         shell::Shell,
+        translator::translate,
     },
 };
 
@@ -58,23 +60,6 @@ fn set_status(status: InitStatus) {
 pub(crate) fn provide_password(password: String) {
     if let Some(tx) = PASSWORD_TX.lock().unwrap().take() {
         let _ = tx.send(password);
-    }
-}
-
-pub(crate) fn show_main_window(app: &AppHandle, view: Option<String>) {
-    if let Some(window) = app.get_webview_window("main") {
-        let _ = window.show();
-        let _ = window.unminimize();
-        let _ = window.set_focus();
-    }
-    if let Some(view) = view {
-        events::emit_show_view(app, view);
-    }
-}
-
-pub(crate) fn hide_main_window(app: &AppHandle) {
-    if let Some(window) = app.get_webview_window("main") {
-        let _ = window.hide();
     }
 }
 
@@ -120,8 +105,7 @@ fn bridge_events(app: AppHandle) {
             events::emit_games_changed(&app);
         }
         Event::OpenGameConfig { gid, first_run } => {
-            show_main_window(&app, None);
-            events::emit_open_game_config(
+            windows::open_game_config(
                 &app,
                 OpenGameConfig {
                     id: *gid,
@@ -130,7 +114,7 @@ fn bridge_events(app: AppHandle) {
             );
             events::emit_games_changed(&app);
         }
-        Event::AskDeckyInstall | Event::ShowGui => show_main_window(&app, None),
+        Event::AskDeckyInstall | Event::ShowGui => windows::show_main(&app),
         Event::ApplicationStop => {
             info!(target: LOG, "Application finished");
             std::process::exit(0);
@@ -151,7 +135,7 @@ fn initialize(app: AppHandle, exec_path: String, t0: Instant) {
         let (tx, rx) = channel();
         *PASSWORD_TX.lock().unwrap() = Some(tx);
         set_status(InitStatus::Password);
-        show_main_window(&app, None);
+        windows::show_main(&app);
         password = rx.recv().unwrap_or_default();
         set_status(InitStatus::Loading);
     }
@@ -161,13 +145,13 @@ fn initialize(app: AppHandle, exec_path: String, t0: Instant) {
     if !is_module_loaded("asus_armoury") {
         log::error!(target: LOG, "Missing 'asus_armoury' kernel module");
         set_status(InitStatus::MissingModule);
-        show_main_window(&app, None);
+        windows::show_main(&app);
         return;
     }
 
     application::init(&exec_path);
-    // Dependency order: OpenRGB <- Hardware <- Performance <- Steam
-    openrgb::get().start();
+    // Dependency order: RGB <- Hardware <- Performance <- Steam
+    rgb::get().start();
     hardware::get().start();
     performance::get().start();
     steam::get().start();
@@ -188,7 +172,7 @@ fn initialize(app: AppHandle, exec_path: String, t0: Instant) {
     events::emit_state_changed(&app);
 
     if !application::is_start_minimized() {
-        show_main_window(&app, None);
+        windows::show_main(&app);
     }
 }
 
@@ -233,6 +217,8 @@ pub fn run(argv0: &str) {
 
     utils::single_instance::acquire_single_instance(&constants::LOCK_FILE);
     logger::initialize(Some(constants::LOG_FILE_NAME), Some(&constants::LOG_DIR));
+    // Off the main thread: right after login the notifications service may take a while to answer
+    thread::spawn(|| TOASTER.show_toast(&translate("initializing")));
 
     let title = format!("Starting {}", constants::APP_NAME);
     info!(target: LOG, "###################################################");
@@ -262,7 +248,7 @@ pub fn run(argv0: &str) {
                         // Closing only hides the window, the app lives in the tray
                         if status() == InitStatus::Ready {
                             api.prevent_close();
-                            hide_main_window(&h);
+                            windows::hide_main(&h);
                         }
                     }
                 });
@@ -294,6 +280,9 @@ pub fn run(argv0: &str) {
             commands::answer_decky_install,
             commands::get_fan_curves,
             commands::save_fan_curves,
+            commands::open_games_window,
+            commands::open_fans_window,
+            commands::take_pending_game,
             commands::hide_window,
             commands::quit,
         ])
@@ -306,7 +295,7 @@ pub fn run(argv0: &str) {
             // Keep running in the tray when the last window is closed
             RunEvent::ExitRequested { api, code, .. } if code.is_none() && status() == InitStatus::Ready => {
                 api.prevent_exit();
-                hide_main_window(app);
+                windows::hide_main(app);
             }
             RunEvent::Exit => info!(target: LOG, "Stopped {} v{}", constants::APP_NAME, constants::APP_VERSION),
             _ => {}

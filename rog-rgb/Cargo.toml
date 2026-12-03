@@ -1,0 +1,16 @@
+[package]
+name = "rog-rgb"
+version = "1.0.0"
+description = "RGB lighting engine for Asus ROG and TUF devices on Linux"
+authors = ["Emiliopg91 <ojosdeserbio@gmail.com>"]
+edition = "2024"
+license = "GPL-2.0-or-later"
+repository = "https://github.com/Emiliopg91/RogPerfTuner"
+publish = false
+
+[dependencies]
+libc = "^0.2"
+log = "^0.4"
+
+[dev-dependencies]
+log = { version = "^0.4", features = ["std"] }

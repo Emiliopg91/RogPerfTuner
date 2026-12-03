@@ -1,7 +1,7 @@
 {
   "$schema": "../gen/schemas/desktop-schema.json",
   "identifier": "default",
-  "description": "Capability for the main window",
-  "windows": ["main"],
-  "permissions": ["core:default"]
+  "description": "Capability for the application windows",
+  "windows": ["main", "games", "fans"],
+  "permissions": ["core:default", "core:window:allow-close", "core:window:allow-destroy"]
 }

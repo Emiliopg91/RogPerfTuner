@@ -2,19 +2,15 @@
 
 import { listen } from "@tauri-apps/api/event";
 
-import { InitStatus, OpenGameConfig } from "./models";
+import { InitStatus } from "./models";
 
 export class BackendListener {
 	public static onGamesChanged(callback: () => void): () => void {
 	  return BackendListener.inner_listen<undefined>("games_changed", callback);
 	}
 
-	public static onOpenGameConfig(callback: (payload: OpenGameConfig) => void): () => void {
-	  return BackendListener.inner_listen<OpenGameConfig>("open_game_config", callback);
-	}
-
-	public static onShowView(callback: (payload: string) => void): () => void {
-	  return BackendListener.inner_listen<string>("show_view", callback);
+	public static onOpenGameConfig(callback: () => void): () => void {
+	  return BackendListener.inner_listen<undefined>("open_game_config", callback);
 	}
 
 	public static onStateChanged(callback: () => void): () => void {

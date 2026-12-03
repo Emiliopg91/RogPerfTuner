@@ -18,7 +18,6 @@ use crate::{
             firmware::asus_armoury::{boot_sound_client::BOOT_SOUND, panel_overdrive_client::PANEL_OVERDRIVE},
         },
         lib::usb_client as usb,
-        tcp::open_rgb::open_rgb_client::OPENRGB,
     },
     features::features,
     models::hardware::{BatteryThreshold, UsbIdentifier},
@@ -53,7 +52,7 @@ pub fn get() -> &'static HardwareService {
 }
 
 fn is_compatible(dev: &UsbIdentifier) -> bool {
-    OPENRGB.device_name(dev).is_some()
+    dev.rgb_device_name().is_some()
 }
 
 /// Copies the Vulkan/OpenCL ICD files of the GPU so games can be pinned to it.
@@ -161,11 +160,11 @@ impl HardwareService {
         let (current, added, removed) = usb::compare_connected_devs(&previous, &is_compatible);
         if !added.is_empty() {
             info!(target: LOG, "Added compatible device(s):");
-            tabbed(|| added.iter().for_each(|d| info!(target: LOG, "{}", OPENRGB.device_name(d).unwrap_or(&d.name))));
+            tabbed(|| added.iter().for_each(|d| info!(target: LOG, "{}", d.rgb_device_name().unwrap_or(&d.name))));
         }
         if !removed.is_empty() {
             info!(target: LOG, "Removed compatible device(s):");
-            tabbed(|| removed.iter().for_each(|d| info!(target: LOG, "{}", OPENRGB.device_name(d).unwrap_or(&d.name))));
+            tabbed(|| removed.iter().for_each(|d| info!(target: LOG, "{}", d.rgb_device_name().unwrap_or(&d.name))));
         }
         self.state.lock().unwrap().connected_devices = current;
         if !added.is_empty() {

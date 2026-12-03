@@ -3054,6 +3054,7 @@ dependencies = [
  "log",
  "noyalib",
  "regex",
+ "rog-rgb",
  "serde",
  "serde_json",
  "tauri",
@@ -3062,6 +3063,14 @@ dependencies = [
  "thiserror 2.0.21",
  "tray-icon",
  "zbus 5.19.0",
+]
+
+[[package]]
+name = "rog-rgb"
+version = "1.0.0"
+dependencies = [
+ "libc",
+ "log",
 ]
 
 [[package]]

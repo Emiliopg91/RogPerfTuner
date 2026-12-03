@@ -1,0 +1,7386 @@
+device TufKeyboard 1875 0075 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo
+led Underglow left
+led Underglow right
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0d086cd018096dd1190a6ed2120b6fd3130c70d4140d71d5150e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30b869cd31
+fO 65 00c0810200b96ace32ba6bcf33
+device TufKeyboard 1875 00d7 TEST Test
+zone 108 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo
+led Underglow left
+led Underglow right
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd00d096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d6150f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810300b86ace32b96bcf33ba6cd034
+device TufKeyboard 18cf 0075 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo
+led Underglow left
+led Underglow right
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0d086cd018096dd1190a6ed2120b6fd3130c70d4140d71d5150e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30b869cd31
+fO 65 00c0810200b96ace32ba6bcf33
+device TufKeyboard 18cf 00d7 TEST Test
+zone 108 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo
+led Underglow left
+led Underglow right
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd00d096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d6150f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810300b86ace32b96bcf33ba6cd034
+device TufKeyboard 18af 0075 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo
+led Underglow left
+led Underglow right
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0d086cd018096dd1190a6ed2120b6fd3130c70d4140d71d5150e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30b869cd31
+fO 65 00c0810200b96ace32ba6bcf33
+device TufKeyboard 18af 00d7 TEST Test
+zone 108 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo
+led Underglow left
+led Underglow right
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd00d096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d6150f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810300b86ace32b96bcf33ba6cd034
+device TufKeyboard 194b 0075 TEST Test
+zone 104 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0d086cd018096dd1190a6ed2120b6fd3130c70d4140d71d5150e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810e009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30
+device TufKeyboard 194b 00d7 TEST Test
+zone 105 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd00d096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d6150f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+device TufKeyboard 18aa 0075 TEST Test
+zone 104 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0d086cd018096dd1190a6ed2120b6fd3130c70d4140d71d5150e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810e009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30
+device TufKeyboard 18aa 00d7 TEST Test
+zone 105 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd00d096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d6150f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+device TufKeyboard 18f8 0075 TEST Test
+zone 106 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf15086cd018096dd1190a6ed2120b6fd3130c70d4140d71d51d0e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30a869cd31
+fO 65 00c0810100b06ace32
+device TufKeyboard 18f8 00d7 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd015096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d61d0f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810200a86ace32b06bcf33
+device TufKeyboard 1951 0075 TEST Test
+zone 106 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf15086cd018096dd1190a6ed2120b6fd3130c70d4140d71d51d0e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30a869cd31
+fO 65 00c0810100b06ace32
+device TufKeyboard 1951 00d7 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd015096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d61d0f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810200a86ace32b06bcf33
+device TufKeyboard 1b12 0075 TEST Test
+zone 106 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf15086cd018096dd1190a6ed2120b6fd3130c70d4140d71d51d0e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30a869cd31
+fO 65 00c0810100b06ace32
+device TufKeyboard 1b12 00d7 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd015096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d61d0f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810200a86ace32b06bcf33
+device TufKeyboard 19f6 0075 TEST Test
+zone 106 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf15086cd018096dd1190a6ed2120b6fd3130c70d4140d71d51d0e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30a869cd31
+fO 65 00c0810100b06ace32
+device TufKeyboard 19f6 00d7 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd015096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d61d0f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810200a86ace32b06bcf33
+device TufKeyboard 19f8 0075 TEST Test
+zone 106 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf15086cd018096dd1190a6ed2120b6fd3130c70d4140d71d51d0e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30a869cd31
+fO 65 00c0810100b06ace32
+device TufKeyboard 19f8 00d7 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd015096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d61d0f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810200a86ace32b06bcf33
+device TufKeyboard 1ab3 0075 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: Space
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: Space
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Logo
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0d086cd018096dd1190a6ed2120b6fd3130c70d4140d71d5150e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e52d1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf03d298df1482a8ef2492b8ff3422c90f4432d91f5
+fO 65 00c0810f00442e92f6502f93f7513094f84a3195f94b3296fa4c3397fb583498fc593599fd52369afe53379bff54389c004d399d01603a9e02613b9f035a3ca004
+fO 65 00c0810f005b3da1055c3ea2065d3fa3076840a4086941a5096242a60a6343a70b6544a80c7045a90d7946aa0e6a47ab0f7c48ac107849ad117a4aae127b4baf13
+fO 65 00c0810f007d4cb014804db115814eb216824fb3178550b4188851b5198952b61a8a53b71b8c54b81c8d55b91d9056ba1e9157bb1f9258bc209559bd21995abe22
+fO 65 00c0810f009a5bbf239b5cc0249c5dc1259d5ec226a05fc327a160c428a261c529a362c62aa463c72ba964c82caa65c92dab66ca2eac67cb2fad68cc30b169cd31
+fO 65 00c0810200b26ace32b46bcf33
+device TufKeyboard 1ab3 00d7 TEST Test
+zone 108 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: Space
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: Space
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Logo
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd00d096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d6150f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f002d1f83e7392084e8322185e9332286ea342387eb352488ec402589ed41268aee3a278bef3b288cf03c298df13d2a8ef2482b8ff3492c90f4422d91f5
+fO 65 00c0810f00432e92f6442f93f7503094f8513195f94a3296fa4b3397fb4c3498fc583599fd59369afe52379bff53389c0054399d014d3a9e02603b9f03613ca004
+fO 65 00c0810f005a3da1055b3ea2065c3fa3075d40a4086841a5096942a60a6243a70b6344a80c6545a90d7046aa0e7947ab0f6a48ac106b49ad117c4aae12784baf13
+fO 65 00c0810f007b4cb0147d4db115804eb216814fb3178250b4188551b5198852b61a8953b71b8a54b81c8c55b91d8d56ba1e9057bb1f9158bc209259bd21955abe22
+fO 65 00c0810f00995bbf239a5cc0249b5dc1259c5ec2269d5fc327a060c428a161c529a262c62aa363c72ba464c82ca965c92daa66ca2eab67cb2fac68cc30ad69cd31
+fO 65 00c0810300b16ace32b26bcf33b46cd034
+device TufKeyboard 1ab5 0075 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: Space
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: Space
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Logo
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0d086cd018096dd1190a6ed2120b6fd3130c70d4140d71d5150e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e52d1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf03d298df1482a8ef2492b8ff3422c90f4432d91f5
+fO 65 00c0810f00442e92f6502f93f7513094f84a3195f94b3296fa4c3397fb583498fc593599fd52369afe53379bff54389c004d399d01603a9e02613b9f035a3ca004
+fO 65 00c0810f005b3da1055c3ea2065d3fa3076840a4086941a5096242a60a6343a70b6544a80c7045a90d7946aa0e6a47ab0f7c48ac107849ad117a4aae127b4baf13
+fO 65 00c0810f007d4cb014804db115814eb216824fb3178550b4188851b5198952b61a8a53b71b8c54b81c8d55b91d9056ba1e9157bb1f9258bc209559bd21995abe22
+fO 65 00c0810f009a5bbf239b5cc0249c5dc1259d5ec226a05fc327a160c428a261c529a362c62aa463c72ba964c82caa65c92dab66ca2eac67cb2fad68cc30b169cd31
+fO 65 00c0810200b26ace32b46bcf33
+device TufKeyboard 1ab5 00d7 TEST Test
+zone 108 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: Space
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: Space
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Logo
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd00d096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d6150f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f002d1f83e7392084e8322185e9332286ea342387eb352488ec402589ed41268aee3a278bef3b288cf03c298df13d2a8ef2482b8ff3492c90f4422d91f5
+fO 65 00c0810f00432e92f6442f93f7503094f8513195f94a3296fa4b3397fb4c3498fc583599fd59369afe52379bff53389c0054399d014d3a9e02603b9f03613ca004
+fO 65 00c0810f005a3da1055b3ea2065c3fa3075d40a4086841a5096942a60a6243a70b6344a80c6545a90d7046aa0e7947ab0f6a48ac106b49ad117c4aae12784baf13
+fO 65 00c0810f007b4cb0147d4db115804eb216814fb3178250b4188551b5198852b61a8953b71b8a54b81c8c55b91d8d56ba1e9057bb1f9158bc209259bd21955abe22
+fO 65 00c0810f00995bbf239a5cc0249b5dc1259c5ec2269d5fc327a060c428a161c529a262c62aa363c72ba464c82ca965c92daa66ca2eab67cb2fac68cc30ad69cd31
+fO 65 00c0810300b16ace32b26bcf33b46cd034
+device TufKeyboard 1b78 00d7 TEST Test
+zone 104 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: F1
+led Key: 1
+led Key: Q
+led Key: A
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F2
+led Key: 2
+led Key: W
+led Key: S
+led Key: Z
+led Key: Left Alt
+led Key: F3
+led Key: 3
+led Key: E
+led Key: D
+led Key: X
+led Key: F4
+led Key: 4
+led Key: R
+led Key: F
+led Key: C
+led Key: F5
+led Key: 5
+led Key: T
+led Key: G
+led Key: V
+led Key: Space
+led Key: F6
+led Key: 6
+led Key: Y
+led Key: H
+led Key: B
+led Key: Space
+led Key: F7
+led Key: 7
+led Key: U
+led Key: J
+led Key: N
+led Key: Space
+led Key: F8
+led Key: 8
+led Key: I
+led Key: K
+led Key: M
+led Key: F9
+led Key: 9
+led Key: O
+led Key: L
+led Key: ,
+led Key: F10
+led Key: 0
+led Key: P
+led Key: ;
+led Key: .
+led Key: Right Alt
+led Key: F11
+led Key: -
+led Key: [
+led Key: '
+led Key: /
+led Key: Right Fn
+led Key: F12
+led Key: =
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: Right Control
+led Key: Insert
+led Key: Backspace
+led Key: Enter (ISO)
+led Key: Left Arrow
+led Key: Delete
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Page Up
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Right Arrow
+led Key: Page Down
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad 0
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Logo
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Key: Space
+led Key: Space
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace08076bcf09086cd00a096dd10b0a6ed20c0b6fd30d0c70d4100d71d5110e72d6120f73d7
+fO 65 00c0810f00131074d8141175d9151276da181377db191478dc1a1579dd1b167ade1c177bdf20187ce021197de1221a7ee2231b7fe3241c80e4281d81e5291e82e6
+fO 65 00c0810f002a1f83e72b2084e82c2185e92d2286ea302387eb312488ec322589ed33268aee34278bef35288cf038298df1392a8ef23a2b8ff33b2c90f43c2d91f5
+fO 65 00c0810f003d2e92f6402f93f7413094f8423195f9433296fa443397fb483498fc493599fd4a369afe4b379bff4c389c0050399d01513a9e02523b9f03533ca004
+fO 65 00c0810f00543da105553ea206583fa3075940a4085a41a5095b42a60a5c43a70b5d44a80c6045a90d6146aa0e6247ab0f6348ac106449ad11654aae12684baf13
+fO 65 00c0810f00694cb0146b4db1156d4eb216704fb3177450b4187551b5197852b61a7953b71b7a54b81c7b55b91d7c56ba1e7d57bb1f8058bc208159bd21825abe22
+fO 65 00c0810e00835bbf23845cc024855dc125895ec2268a5fc3278b60c4288c61c5298d62c62a8863c72b9164c82c9265c92d9466ca2e2567cb2f4568cc30
+device TufKeyboard 1aae 0075 TEST Test
+zone 101 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: F1
+led Key: 1
+led Key: Q
+led Key: A
+led Key: Left Windows
+led Key: F2
+led Key: 2
+led Key: W
+led Key: S
+led Key: Z
+led Key: Left Alt
+led Key: F3
+led Key: 3
+led Key: E
+led Key: D
+led Key: X
+led Key: F4
+led Key: 4
+led Key: R
+led Key: F
+led Key: C
+led Key: F5
+led Key: 5
+led Key: T
+led Key: G
+led Key: V
+led Key: Space
+led Key: F6
+led Key: 6
+led Key: Y
+led Key: H
+led Key: B
+led Key: Space
+led Key: F7
+led Key: 7
+led Key: U
+led Key: J
+led Key: N
+led Key: Space
+led Key: F8
+led Key: 8
+led Key: I
+led Key: K
+led Key: M
+led Key: F9
+led Key: 9
+led Key: O
+led Key: L
+led Key: ,
+led Key: F10
+led Key: 0
+led Key: P
+led Key: ;
+led Key: .
+led Key: Right Alt
+led Key: F11
+led Key: -
+led Key: [
+led Key: '
+led Key: /
+led Key: Right Fn
+led Key: F12
+led Key: =
+led Key: ]
+led Key: Right Shift
+led Key: Right Control
+led Key: Insert
+led Key: Backspace
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Left Arrow
+led Key: Delete
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Page Up
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Right Arrow
+led Key: Page Down
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad 0
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Logo
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace08076bcf09086cd00a096dd10b0a6ed20d0b6fd3100c70d4110d71d5120e72d6130f73d7
+fO 65 00c0810f00141074d8151175d9181276da191377db1a1478dc1b1579dd1c167ade20177bdf21187ce022197de1231a7ee2241b7fe3281c80e4291d81e52a1e82e6
+fO 65 00c0810f002b1f83e72c2084e82d2185e9302286ea312387eb322488ec332589ed34268aee35278bef38288cf039298df13a2a8ef23b2b8ff33c2c90f43d2d91f5
+fO 65 00c0810f00402e92f6412f93f7423094f8433195f9443296fa483397fb493498fc4a3599fd4b369afe4c379bff50389c0051399d01523a9e02533b9f03543ca004
+fO 65 00c0810f00553da105583ea206593fa3075a40a4085b41a5095c42a60a5d43a70b6044a80c6145a90d6246aa0e6447ab0f6548ac106849ad11694aae126a4baf13
+fO 65 00c0810f006b4cb0146d4db115704eb216744fb3177550b4187851b5197952b61a7a53b71b7b54b81c7c55b91d7d56ba1e8057bb1f8158bc208259bd21835abe22
+fO 65 00c0810b00845bbf23855cc024895dc1258a5ec2268b5fc3278c60c4288d61c5298862c62a9163c72b9264c82c9465c92d
+device TufKeyboard 1aae 00d7 TEST Test
+zone 102 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: F1
+led Key: 1
+led Key: Q
+led Key: A
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F2
+led Key: 2
+led Key: W
+led Key: S
+led Key: Z
+led Key: Left Alt
+led Key: F3
+led Key: 3
+led Key: E
+led Key: D
+led Key: X
+led Key: F4
+led Key: 4
+led Key: R
+led Key: F
+led Key: C
+led Key: F5
+led Key: 5
+led Key: T
+led Key: G
+led Key: V
+led Key: Space
+led Key: F6
+led Key: 6
+led Key: Y
+led Key: H
+led Key: B
+led Key: Space
+led Key: F7
+led Key: 7
+led Key: U
+led Key: J
+led Key: N
+led Key: Space
+led Key: F8
+led Key: 8
+led Key: I
+led Key: K
+led Key: M
+led Key: F9
+led Key: 9
+led Key: O
+led Key: L
+led Key: ,
+led Key: F10
+led Key: 0
+led Key: P
+led Key: ;
+led Key: .
+led Key: Right Alt
+led Key: F11
+led Key: -
+led Key: [
+led Key: '
+led Key: /
+led Key: Right Fn
+led Key: F12
+led Key: =
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: Right Control
+led Key: Insert
+led Key: Backspace
+led Key: Enter (ISO)
+led Key: Left Arrow
+led Key: Delete
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Page Up
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Right Arrow
+led Key: Page Down
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad 0
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Logo
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace08076bcf09086cd00a096dd10b0a6ed20c0b6fd30d0c70d4100d71d5110e72d6120f73d7
+fO 65 00c0810f00131074d8141175d9151276da181377db191478dc1a1579dd1b167ade1c177bdf20187ce021197de1221a7ee2231b7fe3241c80e4281d81e5291e82e6
+fO 65 00c0810f002a1f83e72b2084e82c2185e92d2286ea302387eb312488ec322589ed33268aee34278bef35288cf038298df1392a8ef23a2b8ff33b2c90f43c2d91f5
+fO 65 00c0810f003d2e92f6402f93f7413094f8423195f9433296fa443397fb483498fc493599fd4a369afe4b379bff4c389c0050399d01513a9e02523b9f03533ca004
+fO 65 00c0810f00543da105553ea206583fa3075940a4085a41a5095b42a60a5c43a70b5d44a80c6045a90d6146aa0e6247ab0f6348ac106449ad11654aae12684baf13
+fO 65 00c0810f00694cb0146b4db1156d4eb216704fb3177450b4187551b5197852b61a7953b71b7a54b81c7b55b91d7c56ba1e7d57bb1f8058bc208159bd21825abe22
+fO 65 00c0810c00835bbf23845cc024855dc125895ec2268a5fc3278b60c4288c61c5298d62c62a8863c72b9164c82c9265c92d9466ca2e
+device TufKeyboard 19fe 0075 TEST Test
+zone 106 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf15086cd018096dd1190a6ed2120b6fd3130c70d4140d71d51d0e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc30b069cd31
+fO 65 00c0810100a86ace32
+device TufKeyboard 19fe 00d7 TEST Test
+zone 107 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Logo 1
+led Logo 2
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd015096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d61d0f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810200b06ace32a86bcf33
+device TufKeyboard 19fc 0075 TEST Test
+zone 134 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Underglow LED 1
+led Underglow LED 2
+led Underglow LED 3
+led Underglow LED 4
+led Underglow LED 5
+led Underglow LED 6
+led Underglow LED 7
+led Underglow LED 8
+led Underglow LED 9
+led Underglow LED 10
+led Underglow LED 11
+led Underglow LED 12
+led Underglow LED 13
+led Underglow LED 14
+led Underglow LED 15
+led Underglow LED 16
+led Underglow LED 17
+led Underglow LED 18
+led Underglow LED 19
+led Underglow LED 20
+led Underglow LED 21
+led Underglow LED 22
+led Underglow LED 23
+led Underglow LED 24
+led Underglow LED 25
+led Underglow LED 26
+led Underglow LED 27
+led Underglow LED 28
+led Underglow LED 29
+led Underglow LED 30
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf15086cd018096dd1190a6ed2120b6fd3130c70d4140d71d51d0e72d6200f73d7
+fO 65 00c0810f00211074d81a1175d91b1276da1c1377db281478dc291579dd22167ade23177bdf24187ce030197de1311a7ee22a1b7fe32b1c80e42c1d81e5391e82e6
+fO 65 00c0810f00321f83e7332084e8342185e9352286ea402387eb412488ec3a2589ed3b268aee3c278bef48288cf049298df1422a8ef2432b8ff3442c90f4502d91f5
+fO 65 00c0810f00512e92f64a2f93f74b3094f84c3195f9583296fa593397fb523498fc533599fd54369afe4d379bff60389c0061399d015a3a9e025b3b9f035c3ca004
+fO 65 00c0810f005d3da105683ea206693fa3076240a4086341a5096542a60a7043a70b7944a80c6a45a90d7c46aa0e7847ab0f7a48ac107b49ad117d4aae12804baf13
+fO 65 00c0810f00814cb014824db115854eb216884fb3178950b4188a51b5198c52b61a8d53b71b9054b81c9155b91d9256ba1e9557bb1f9958bc209a59bd219b5abe22
+fO 65 00c0810f009c5bbf239d5cc024a15dc125a25ec226a35fc327a460c428a961c529aa62c62aab63c72bac64c82cad65c92db166ca2eb267cb2fb468cc300669cd31
+fO 65 00c0810f000e6ace32166bcf331e6cd034266dd1352e6ed236366fd3373e70d4384671d5394e72d63a5673d73b5e74d83c6675d93d6e76da3e7677db3f7e78dc40
+fO 65 00c0810e008679dd418e7ade42967bdf439e7ce044a67de145ae7ee246b67fe347be80e448c681e549ce82e64ad683e74bde84e84ce685e94dee86ea4e
+device TufKeyboard 19fc 00d7 TEST Test
+zone 135 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Underglow LED 1
+led Underglow LED 2
+led Underglow LED 3
+led Underglow LED 4
+led Underglow LED 5
+led Underglow LED 6
+led Underglow LED 7
+led Underglow LED 8
+led Underglow LED 9
+led Underglow LED 10
+led Underglow LED 11
+led Underglow LED 12
+led Underglow LED 13
+led Underglow LED 14
+led Underglow LED 15
+led Underglow LED 16
+led Underglow LED 17
+led Underglow LED 18
+led Underglow LED 19
+led Underglow LED 20
+led Underglow LED 21
+led Underglow LED 22
+led Underglow LED 23
+led Underglow LED 24
+led Underglow LED 25
+led Underglow LED 26
+led Underglow LED 27
+led Underglow LED 28
+led Underglow LED 29
+led Underglow LED 30
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace11076bcf0c086cd015096dd1180a6ed2190b6fd3120c70d4130d71d5140e72d61d0f73d7
+fO 65 00c0810f00201074d8211175d91a1276da1b1377db1c1478dc281579dd29167ade22177bdf23187ce024197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00391f83e7322084e8332185e9342286ea352387eb402488ec412589ed3a268aee3b278bef3c288cf048298df1492a8ef2422b8ff3432c90f4442d91f5
+fO 65 00c0810f00502e92f6512f93f74a3094f84b3195f94c3296fa583397fb593498fc523599fd53369afe54379bff4d389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6543a70b7044a80c7945a90d6a46aa0e6b47ab0f7c48ac107849ad117b4aae127d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+fO 65 00c0810f00066ace320e6bcf33166cd0341e6dd135266ed2362e6fd3373670d4383e71d5394672d63a4e73d73b5674d83c5e75d93d6676da3e6e77db3f7678dc40
+fO 65 00c0810f007e79dd41867ade428e7bdf43967ce0449e7de145a67ee246ae7fe347b680e448be81e549c682e64ace83e74bd684e84cde85e94de686ea4eee87eb4f
+device TufKeyboard 1a83 0075 TEST Test
+zone 81 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: F1
+led Key: 1
+led Key: Left Windows
+led Key: F2
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F3
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F4
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F5
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: F6
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F7
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F8
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F9
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F10
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F11
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F12
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: Left Arrow
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace08076bcf09086cd00d096dd1100a6ed2110b6fd30a0c70d40b0d71d5140e72d6150f73d7
+fO 65 00c0810f00181074d8191175d9121276da131377db1c1478dc201579dd21167ade1a177bdf1b187ce024197de1281a7ee2291b7fe3221c80e4231d81e52c1e82e6
+fO 65 00c0810f00301f83e7312084e82a2185e92b2286ea342387eb352488ec382589ed39268aee32278bef33288cf03c298df1402a8ef2412b8ff33a2c90f43b2d91f5
+fO 65 00c0810f00442e92f6482f93f7493094f8423195f9433296fa4c3397fb503498fc513599fd4a369afe4b379bff54389c0055399d01583a9e02593b9f03523ca004
+fO 65 00c0810f00533da1055c3ea2065d3fa3076040a4086141a5095a42a60a5b43a70b6444a80c6545a90d6946aa0e6247ab0f6d48ac106a49ad116b4aae12744baf13
+fO 65 00c0810600754cb014794db1157a4eb2167b4fb3177c50b4187d51b519
+device TufKeyboard 1a83 00d7 TEST Test
+zone 82 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: F1
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F2
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F3
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F4
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F5
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: F6
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F7
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F8
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F9
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F10
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F11
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F12
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Left Arrow
+led Key: Enter (ISO)
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace08076bcf09086cd00c096dd10d0a6ed2100b6fd3110c70d40a0d71d50b0e72d6140f73d7
+fO 65 00c0810f00151074d8181175d9191276da121377db131478dc1c1579dd20167ade21177bdf1a187ce01b197de1241a7ee2281b7fe3291c80e4221d81e5231e82e6
+fO 65 00c0810f002c1f83e7302084e8312185e92a2286ea2b2387eb342488ec352589ed38268aee39278bef32288cf033298df13c2a8ef2402b8ff3412c90f43a2d91f5
+fO 65 00c0810f003b2e92f6442f93f7483094f8493195f9423296fa433397fb4c3498fc503599fd51369afe4a379bff4b389c0054399d01553a9e02583b9f03593ca004
+fO 65 00c0810f00523da105533ea2065c3fa3075d40a4086041a5096142a60a5a43a70b5b44a80c6445a90d6546aa0e6947ab0f6248ac106b49ad116d4aae126a4baf13
+fO 65 00c0810700744cb014754db115794eb2167a4fb3177b50b4187c51b5197d52b61a
+device TufKeyboard 1a85 0075 TEST Test
+zone 81 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: F1
+led Key: 1
+led Key: Left Windows
+led Key: F2
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F3
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F4
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F5
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: F6
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F7
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F8
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F9
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F10
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F11
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F12
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: Left Arrow
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace08076bcf09086cd00d096dd1100a6ed2110b6fd30a0c70d40b0d71d5140e72d6150f73d7
+fO 65 00c0810f00181074d8191175d9121276da131377db1c1478dc201579dd21167ade1a177bdf1b187ce024197de1281a7ee2291b7fe3221c80e4231d81e52c1e82e6
+fO 65 00c0810f00301f83e7312084e82a2185e92b2286ea342387eb352488ec382589ed39268aee32278bef33288cf03c298df1402a8ef2412b8ff33a2c90f43b2d91f5
+fO 65 00c0810f00442e92f6482f93f7493094f8423195f9433296fa4c3397fb503498fc513599fd4a369afe4b379bff54389c0055399d01583a9e02593b9f03523ca004
+fO 65 00c0810f00533da1055c3ea2065d3fa3076040a4086141a5095a42a60a5b43a70b6444a80c6545a90d6946aa0e6247ab0f6d48ac106a49ad116b4aae12744baf13
+fO 65 00c0810600754cb014794db1157a4eb2167b4fb3177c50b4187d51b519
+device TufKeyboard 1a85 00d7 TEST Test
+zone 82 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: F1
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F2
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F3
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F4
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F5
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: F6
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F7
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F8
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F9
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F10
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F11
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F12
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Left Arrow
+led Key: Enter (ISO)
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace08076bcf09086cd00c096dd10d0a6ed2100b6fd3110c70d40a0d71d50b0e72d6140f73d7
+fO 65 00c0810f00151074d8181175d9191276da121377db131478dc1c1579dd20167ade21177bdf1a187ce01b197de1241a7ee2281b7fe3291c80e4221d81e5231e82e6
+fO 65 00c0810f002c1f83e7302084e8312185e92a2286ea2b2387eb342488ec352589ed38268aee39278bef32288cf033298df13c2a8ef2402b8ff3412c90f43a2d91f5
+fO 65 00c0810f003b2e92f6442f93f7483094f8493195f9423296fa433397fb4c3498fc503599fd51369afe4a379bff4b389c0054399d01553a9e02583b9f03593ca004
+fO 65 00c0810f00523da105533ea2065c3fa3075d40a4086041a5096142a60a5a43a70b5b44a80c6445a90d6546aa0e6947ab0f6248ac106b49ad116d4aae126a4baf13
+fO 65 00c0810700744cb014754db115794eb2167a4fb3177b50b4187c51b5197d52b61a
+device TufKeyboard 193c 0075 TEST Test
+zone 68 Keyboard
+led Key: Escape
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: Left Arrow
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd08066ace0c076bcf10086cd009096dd10a0a6ed2130b6fd3140c70d4180d71d5110e72d6120f73d7
+fO 65 00c0810f001b1074d8201175d9191276da1a1377db231478dc281579dd21167ade22177bdf2b187ce030197de1291a7ee22a1b7fe3331c80e4341d81e5381e82e6
+fO 65 00c0810f00311f83e7322084e83b2185e9402286ea392387eb3a2488ec432589ed48268aee41278bef42288cf04b298df1502a8ef2492b8ff34a2c90f4532d91f5
+fO 65 00c0810f004c2e92f6582f93f7513094f8523195f95b3296fa543397fb603498fc593599fd5a369afe63379bff5c389c0068399d01613a9e02643b9f03693ca004
+fO 65 00c08108006a3da1056b3ea2066c3fa3077040a4087141a5097242a60a7343a70b7444a80c
+device TufKeyboard 193c 00d7 TEST Test
+zone 69 Keyboard
+led Key: Escape
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Left Arrow
+led Key: Enter (ISO)
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd08066ace0b076bcf0c086cd010096dd1090a6ed20a0b6fd3130c70d4140d71d5180e72d6110f73d7
+fO 65 00c0810f00121074d81b1175d9201276da191377db1a1478dc231579dd28167ade21177bdf22187ce02b197de1301a7ee2291b7fe32a1c80e4331d81e5341e82e6
+fO 65 00c0810f00381f83e7312084e8322185e93b2286ea402387eb392488ec3a2589ed43268aee48278bef41288cf042298df14b2a8ef2502b8ff3492c90f44a2d91f5
+fO 65 00c0810f00532e92f64c2f93f7583094f8513195f9523296fa5b3397fb543498fc603599fd59369afe5a379bff63389c005c399d01683a9e02613b9f03623ca004
+fO 65 00c0810900643da1056a3ea2066b3fa3076c40a4087041a5097142a60a7243a70b7344a80c7445a90d
+device TufKeyboard 193e 0075 TEST Test
+zone 68 Keyboard
+led Key: Escape
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: Left Arrow
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd08066ace0c076bcf10086cd009096dd10a0a6ed2130b6fd3140c70d4180d71d5110e72d6120f73d7
+fO 65 00c0810f001b1074d8201175d9191276da1a1377db231478dc281579dd21167ade22177bdf2b187ce030197de1291a7ee22a1b7fe3331c80e4341d81e5381e82e6
+fO 65 00c0810f00311f83e7322084e83b2185e9402286ea392387eb3a2488ec432589ed48268aee41278bef42288cf04b298df1502a8ef2492b8ff34a2c90f4532d91f5
+fO 65 00c0810f004c2e92f6582f93f7513094f8523195f95b3296fa543397fb603498fc593599fd5a369afe63379bff5c389c0068399d01613a9e02643b9f03693ca004
+fO 65 00c08108006a3da1056b3ea2066c3fa3077040a4087141a5097242a60a7343a70b7444a80c
+device TufKeyboard 193e 00d7 TEST Test
+zone 69 Keyboard
+led Key: Escape
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: =
+led Key: [
+led Key: '
+led Key: Right Shift
+led Key: Right Control
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Left Arrow
+led Key: Enter (ISO)
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Insert
+led Key: Delete
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 0012
+iO 65 001212
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd08066ace0b076bcf0c086cd010096dd1090a6ed20a0b6fd3130c70d4140d71d5180e72d6110f73d7
+fO 65 00c0810f00121074d81b1175d9201276da191377db1a1478dc231579dd28167ade21177bdf22187ce02b197de1301a7ee2291b7fe32a1c80e4331d81e5341e82e6
+fO 65 00c0810f00381f83e7312084e8322185e93b2286ea402387eb392488ec3a2589ed43268aee48278bef41288cf042298df14b2a8ef2502b8ff3492c90f44a2d91f5
+fO 65 00c0810f00532e92f64c2f93f7583094f8513195f9523296fa5b3397fb543498fc603599fd59369afe5a379bff63389c005c399d01683a9e02613b9f03623ca004
+fO 65 00c0810900643da1056a3ea2066b3fa3076c40a4087041a5097142a60a7243a70b7344a80c7445a90d
+device TufKeyboard 1945 0075 TEST Test
+zone 5 Keyboard
+led Keyboard LED 1
+led Keyboard LED 2
+led Keyboard LED 3
+led Keyboard LED 4
+led Keyboard LED 5
+iO 65 0012
+iO 65 001212
+fO 65 00c0810500000165c9000266ca000367cb000468cc000569cd
+device TufKeyboard 1945 00d7 TEST Test
+zone 5 Keyboard
+led Keyboard LED 1
+led Keyboard LED 2
+led Keyboard LED 3
+led Keyboard LED 4
+led Keyboard LED 5
+iO 65 0012
+iO 65 001212
+fO 65 00c0810500000165c9000266ca000367cb000468cc000569cd
+device TufKeyboard 1899 0075 TEST Test
+zone 5 Keyboard
+led Keyboard LED 1
+led Keyboard LED 2
+led Keyboard LED 3
+led Keyboard LED 4
+led Keyboard LED 5
+iO 65 0012
+iO 65 001212
+fO 65 00c0810500000165c9000266ca000367cb000468cc000569cd
+device TufKeyboard 1899 00d7 TEST Test
+zone 5 Keyboard
+led Keyboard LED 1
+led Keyboard LED 2
+led Keyboard LED 3
+led Keyboard LED 4
+led Keyboard LED 5
+iO 65 0012
+iO 65 001212
+fO 65 00c0810500000165c9000266ca000367cb000468cc000569cd
+device TufKeyboard 184d 1000 TEST Test
+zone 88 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Logo
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 001001
+iO 65 001222
+iO 65 004060
+iO 65 004101
+iO 65 004103
+iO 65 004101
+iO 65 004103
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace09076bcf0d086cd010096dd1110a6ed20a0b6fd30b0c70d40c0d71d5150e72d6180f73d7
+fO 65 00c0810f00191074d8121175d9131276da141377db201478dc211579dd1a167ade1b177bdf1c187ce028197de1291a7ee2221b7fe3231c80e4241d81e5311e82e6
+fO 65 00c0810f002a1f83e72b2084e82c2185e9252286ea382387eb392488ec322589ed33268aee34278bef40288cf041298df13a2a8ef23b2b8ff33c2c90f43d2d91f5
+fO 65 00c0810f00482e92f6492f93f7423094f8433195f9443296fa503397fb513498fc4a3599fd4b369afe4c379bff4d389c0060399d01593a9e02523b9f03533ca004
+fO 65 00c0810f00543da105553ea206683fa3076140a4085a41a5095b42a60a5d43a70b7044a80c6945a90d6246aa0e6c47ab0f7848ac106a49ad116b4aae126d4baf13
+fO 65 00c0810d00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc20
+device TufKeyboard 184d 1001 TEST Test
+zone 105 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Logo
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 001001
+iO 65 001222
+iO 65 004060
+iO 65 004101
+iO 65 004103
+iO 65 004101
+iO 65 004103
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace09076bcf0d086cd010096dd1110a6ed20a0b6fd30b0c70d40c0d71d5150e72d6180f73d7
+fO 65 00c0810f00191074d8121175d9131276da141377db201478dc211579dd1a167ade1b177bdf1c187ce028197de1291a7ee2221b7fe3231c80e4241d81e5311e82e6
+fO 65 00c0810f002a1f83e72b2084e82c2185e9252286ea382387eb392488ec322589ed33268aee34278bef40288cf041298df13a2a8ef23b2b8ff33c2c90f43d2d91f5
+fO 65 00c0810f00482e92f6492f93f7423094f8433195f9443296fa503397fb513498fc4a3599fd4b369afe4c379bff4d389c0060399d01593a9e02523b9f03533ca004
+fO 65 00c0810f00543da105553ea206683fa3076140a4085a41a5095b42a60a5d43a70b7044a80c6945a90d6246aa0e6c47ab0f7848ac106a49ad116b4aae126d4baf13
+fO 65 00c0810f00804cb014814db115824eb216854fb3178850b4188951b5198a52b61a8c53b71b8d54b81c9055b91d9156ba1e9257bb1f9558bc209959bd219a5abe22
+fO 65 00c0810f009b5bbf239c5cc0249d5dc125a15ec226a25fc327a360c428a461c529a962c62aaa63c72bab64c82cac65c92dad66ca2eb167cb2fb268cc30b469cd31
+device TufKeyboard 184d 1002 TEST Test
+zone 105 Keyboard
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Logo
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: Right Shift
+led Key: F12
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 001001
+iO 65 001222
+iO 65 004060
+iO 65 004101
+iO 65 004103
+iO 65 004101
+iO 65 004103
+fO 65 00c0810f00010165c9020266ca030367cb040468cc050569cd09066ace0a076bcf0b086cd00c096dd1110a6ed2120b6fd3130c70d4140d71d5150e72d6190f73d7
+fO 65 00c0810f001a1074d81c1175d9201276da211377db221478dc231579dd24167ade25177bdf29187ce02d197de1301a7ee2311b7fe32a1c80e42b1d81e52c1e82e6
+fO 65 00c0810f00351f83e7382084e8392185e9322286ea332387eb342488ec402589ed41268aee3a278bef3b288cf03c298df1482a8ef2492b8ff3422c90f4432d91f5
+fO 65 00c0810f00442e92f6512f93f74a3094f84b3195f94c3296fa453397fb583498fc593599fd52369afe53379bff54389c0060399d01613a9e025a3b9f035b3ca004
+fO 65 00c0810f005c3da1055d3ea206683fa3076940a4086241a5096342a60a6443a70b7044a80c7145a90d6a46aa0e6b47ab0f6c48ac106d49ad11804aae12794baf13
+fO 65 00c0810f00724cb014734db115744eb216754fb3178850b4188151b5197a52b61a7b53b71b7d54b81c9055b91d8956ba1e8257bb1f8c58bc209859bd218a5abe22
+fO 65 00c0810f008b5bbf238d5cc024a05dc125a15ec226a25fc327a560c428a861c529a962c62aaa63c72bac64c82cad65c92db066ca2eb167cb2fb268cc30b569cd31
+device TufKeyboard 184d 2000 TEST Test
+zone 89 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Logo
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 001001
+iO 65 001222
+iO 65 004060
+iO 65 004101
+iO 65 004103
+iO 65 004101
+iO 65 004103
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace09076bcf0c086cd00d096dd1100a6ed2110b6fd30a0c70d40b0d71d5140e72d6150f73d7
+fO 65 00c0810f00181074d8191175d9121276da131377db1c1478dc201579dd21167ade1a177bdf1b187ce024197de1281a7ee2291b7fe3221c80e4231d81e52c1e82e6
+fO 65 00c0810f00311f83e72a2084e82b2185e9342286ea252387eb382488ec392589ed32268aee33278bef3c288cf040298df1412a8ef23a2b8ff33b2c90f4442d91f5
+fO 65 00c0810f00452e92f6482f93f7493094f8423195f9433296fa4c3397fb503498fc513599fd4a369afe4b379bff54389c004d399d01603a9e02593b9f03523ca004
+fO 65 00c0810f00533da1055c3ea206553fa3076840a4086141a5095a42a60a5b43a70b5d44a80c7045a90d6946aa0e6247ab0f6348ac106c49ad11784aae126b4baf13
+fO 65 00c0810e006d4cb014804db115814eb216824fb3178550b4188851b5198952b61a8a53b71b8c54b81c8d55b91d9056ba1e9157bb1f9258bc209559bd21
+device TufKeyboard 184d 2001 TEST Test
+zone 106 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Logo
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iO 65 001001
+iO 65 001222
+iO 65 004060
+iO 65 004101
+iO 65 004103
+iO 65 004101
+iO 65 004103
+fO 65 00c0810f00000165c9010266ca020367cb030468cc040569cd05066ace09076bcf0c086cd00d096dd1100a6ed2110b6fd30a0c70d40b0d71d5140e72d6150f73d7
+fO 65 00c0810f00181074d8191175d9121276da131377db1c1478dc201579dd21167ade1a177bdf1b187ce024197de1281a7ee2291b7fe3221c80e4231d81e52c1e82e6
+fO 65 00c0810f00311f83e72a2084e82b2185e9342286ea252387eb382488ec392589ed32268aee33278bef3c288cf040298df1412a8ef23a2b8ff33b2c90f4442d91f5
+fO 65 00c0810f00452e92f6482f93f7493094f8423195f9433296fa4c3397fb503498fc513599fd4a369afe4b379bff54389c004d399d01603a9e02593b9f03523ca004
+fO 65 00c0810f00533da1055c3ea206553fa3076840a4086141a5095a42a60a5b43a70b5d44a80c7045a90d6946aa0e6247ab0f6348ac106c49ad11784aae126b4baf13
+fO 65 00c0810f006d4cb014804db115814eb216824fb3178550b4188851b5198952b61a8a53b71b8c54b81c8d55b91d9056ba1e9157bb1f9258bc209559bd21995abe22
+fO 65 00c0810f009a5bbf239b5cc0249c5dc1259d5ec226a15fc327a260c428a361c529a462c62aa963c72baa64c82cab65c92dac66ca2ead67cb2fb168cc30b269cd31
+fO 65 00c0810100b46ace32
+device TufKeyboard 184d 2002 TEST Test
+zone 106 Keyboard
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Logo
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+iO 65 001001
+iO 65 001222
+iO 65 004060
+iO 65 004101
+iO 65 004103
+iO 65 004101
+iO 65 004103
+fO 65 00c0810f00010165c9020266ca030367cb040468cc050569cd09066ace0a076bcf0b086cd00c096dd1110a6ed2120b6fd3130c70d4140d71d5150e72d6190f73d7
+fO 65 00c0810f001a1074d81c1175d9201276da211377db221478dc231579dd24167ade25177bdf29187ce02c197de12d1a7ee2301b7fe3311c80e42a1d81e52b1e82e6
+fO 65 00c0810f00341f83e7352084e8382185e9392286ea322387eb332488ec3c2589ed40268aee41278bef3a288cf03b298df1442a8ef2482b8ff3492c90f4422d91f5
+fO 65 00c0810f00432e92f64c2f93f7513094f84a3195f94b3296fa543397fb453498fc583599fd59369afe52379bff53389c005c399d01603a9e02613b9f035a3ca004
+fO 65 00c0810f005b3da105643ea206653fa3076840a4086941a5096242a60a6343a70b6c44a80c7045a90d7146aa0e6a47ab0f6b48ac107449ad116d4aae12804baf13
+fO 65 00c0810f00794cb014724db115734eb2167c4fb3177550b4188851b5198152b61a7a53b71b7b54b81c7d55b91d9056ba1e8957bb1f8258bc208359bd218c5abe22
+fO 65 00c0810f00985bbf238b5cc0248d5dc125a05ec226a15fc327a260c428a561c529a862c62aa963c72baa64c82cac65c92dad66ca2eb067cb2fb168cc30b269cd31
+fO 65 00c0810100b56ace32
+device TklKeyboard 190c 0000 TEST Test
+zone 86 Keyboard
+zone 2 Logo
+zone 26 Underglow
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: 1
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F1
+led Key: 2
+led Key: W
+led Key: S
+led Key: X
+led Key: F2
+led Key: 3
+led Key: E
+led Key: D
+led Key: C
+led Key: F3
+led Key: 4
+led Key: R
+led Key: F
+led Key: V
+led Key: F4
+led Key: 5
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: 6
+led Key: Y
+led Key: H
+led Key: N
+led Key: F5
+led Key: 7
+led Key: U
+led Key: J
+led Key: M
+led Key: F6
+led Key: 8
+led Key: I
+led Key: K
+led Key: ,
+led Key: Right Alt
+led Key: F7
+led Key: 9
+led Key: O
+led Key: L
+led Key: .
+led Key: F8
+led Key: 0
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F9
+led Key: -
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F10
+led Key: =
+led Key: ]
+led Key: #
+led Key: F11
+led Key: F12
+led Key: Backspace
+led Key: \ (ANSI)
+led Key: Enter
+led Key: Right Shift
+led Key: Right Control
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Logo 1
+led Logo 2
+led Underglow 1
+led Underglow 2
+led Underglow 3
+led Underglow 4
+led Underglow 5
+led Underglow 6
+led Underglow 7
+led Underglow 8
+led Underglow 9
+led Underglow 10
+led Underglow 11
+led Underglow 12
+led Underglow 13
+led Underglow 14
+led Underglow 15
+led Underglow 16
+led Underglow 17
+led Underglow 18
+led Underglow 19
+led Underglow 20
+led Underglow 21
+led Underglow 22
+led Underglow 23
+led Underglow 24
+led Underglow 25
+led Underglow 26
+fO 65 00c0817800000165c9010266ca020367cb030468cc040569cd05066ace0c076bcf15086cd011096dd1120a6ed2130b6fd3140c70d41d0d71d5180e72d6190f73d7
+fO 65 00c08169001a1074d81b1175d91c1276da201377db211478dc221579dd23167ade24177bdf28187ce029197de12a1a7ee22b1b7fe32c1c80e4301d81e5311e82e6
+fO 65 00c0815a00321f83e7332084e8342185e9352286ea392387eb3a2488ec3b2589ed3c268aee40278bef41288cf042298df1432a8ef2442b8ff3482c90f4492d91f5
+fO 65 00c0814b004a2e92f64b2f93f74c3094f84d3195f9503296fa513397fb523498fc533599fd54369afe58379bff59389c005a399d015b3a9e025c3b9f035d3ca004
+fO 65 00c0813c00603da105613ea206623fa3076340a4086541a5096842a60a6943a70b6a44a80c6b45a90d7046aa0e7847ab0f7948ac107a49ad117b4aae127c4baf13
+fO 65 00c0812d007d4cb014814db115824eb216854fb3178950b4188a51b5198c52b61a8d53b71b9154b81c9255b91d9556ba1e8057bb1f9058bc200659bd210e5abe22
+fO 65 00c0811e00165bbf231e5cc024265dc1252e5ec226365fc3273e60c4284661c5294e62c62a5663c72b5e64c82c6665c92d6e66ca2e7667cb2f7e68cc308669cd31
+fO 65 00c0810f008e6ace32966bcf339e6cd034a66dd135ae6ed236b66fd337be70d438c671d539ce72d63affffffffffffffffffffffffffffffffffffffffffffffff
+device Mouse 1845 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1846 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1847 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+iO 65 00512800000004
+fO 65 005128000000040165c9
+device Mouse 1877 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1898 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+iO 65 00512800000004
+fO 65 005128000000040165c9
+device Mouse 189e 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 18a0 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 18b1 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 18cd 0000 TEST Test
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 00512801000004000165c9
+fO 65 00512802000004000266ca
+device Mouse 18dd 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 18e1 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 18e3 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 18e5 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1906 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1908 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1910 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+iO 65 00512800000004
+fO 65 005128000000040165c9
+device Mouse 1947 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 1949 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 1956 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1958 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 195c 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 195e 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 1960 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 1962 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+device Mouse 1977 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+fO 65 0051290500000165c90266ca0367cb0367cb0367cb
+device Mouse 1979 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+fO 65 0051290500000165c90266ca0367cb0367cb0367cb
+device Mouse 197b 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000064
+iO 65 00512801000064
+iO 65 00512802000064
+fO 65 005128000000640165c9
+fO 65 005128010000640266ca
+fO 65 005128020000640367cb
+device Mouse 197d 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000064
+iO 65 00512801000064
+iO 65 00512802000064
+fO 65 005128000000640165c9
+fO 65 005128010000640266ca
+fO 65 005128020000640367cb
+device Mouse 197f 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000064
+iO 65 00512801000064
+iO 65 00512802000064
+fO 65 005128000000640165c9
+fO 65 005128010000640266ca
+fO 65 005128020000640367cb
+device Mouse 1981 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000064
+iO 65 00512801000064
+iO 65 00512802000064
+fO 65 005128000000640165c9
+fO 65 005128010000640266ca
+fO 65 005128020000640367cb
+device Mouse 19d2 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+iO 65 00512800000004
+iO 65 00512801000004
+iO 65 00512802000004
+fO 65 005128000000040165c9
+fO 65 005128010000040266ca
+fO 65 005128020000040367cb
+device Mouse 1a18 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+fO 65 0051290500000367cb0367cb0367cb0367cb0367cb
+fO 65 0051290400050367cb0367cb0165c90266ca
+device Mouse 1a1a 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+zone 1 Underglow
+led Logo LED
+led Scroll Wheel LED
+led Underglow LED
+iO 65 0012
+fO 65 0051290500000367cb0367cb0367cb0367cb0367cb
+fO 65 0051290400050367cb0367cb0165c90266ca
+device Mouse 1a66 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+fO 65 0051290100000165c9
+device Mouse 1a68 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+fO 65 0051290100000165c9
+device Mouse 1a70 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+fO 65 0051290100000165c9
+device Mouse 1a72 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+fO 65 0051290100000165c9
+device Mouse 1a88 0000 TEST Test
+zone 1 Logo
+zone 1 Scroll Wheel
+led Logo LED
+led Scroll Wheel LED
+iO 65 0012
+fO 65 0051290200000165c90266ca
+device Mouse 1a9b 0000 TEST Test
+zone 1 Logo
+led Logo LED
+iO 65 0012
+iO 65 00512800000064
+fO 65 005128000000640165c9
+device SpathaDock ffff 0000 TEST Test
+zone 1 Dock
+led Dock LED
+iO 65 0012
+iO 65 00512804000064
+fO 65 005128040000640165c9
+device Spatha 181c 0000 TEST Test
+zone 1 Side
+zone 1 Scroll Wheel
+zone 1 Logo
+led Side
+led Scroll Wheel
+led Logo
+iF 9 0cc408
+fF 33 1000f0000165c90266ca0367cb
+device StrixEvolve 185b 0000 TEST Test
+zone 1 Underglow
+led Underglow
+iF 9 0cc408
+iF 9 0cc40f001901
+iF 9 0cc40f001aff
+fF 9 0cc40f001c01
+fF 9 0cc40f001d65
+fF 9 0cc40f001ec9
+device Mousemat 1890 0000 TEST Test
+zone 15 Mousemat
+led Mousemat LED 0
+led Mousemat LED 1
+led Mousemat LED 2
+led Mousemat LED 3
+led Mousemat LED 4
+led Mousemat LED 5
+led Mousemat LED 6
+led Mousemat LED 7
+led Mousemat LED 8
+led Mousemat LED 9
+led Mousemat LED 10
+led Mousemat LED 11
+led Mousemat LED 12
+led Mousemat LED 13
+led Mousemat LED 14
+iO 65 ee12
+iO 65 eec081
+fO 65 eec0810000000165c9000266ca000367cb000468cc000569cd00066ace00076bcf00086cd000096dd1000a6ed2000b6fd3000c70d4000d71d5000e72d6000f73d7
+device HeadsetStand 18d9 0000 TEST Test
+zone 17 Underglow
+zone 1 Logo
+led Underglow LED 0
+led Underglow LED 1
+led Underglow LED 2
+led Underglow LED 3
+led Underglow LED 4
+led Underglow LED 5
+led Underglow LED 6
+led Underglow LED 7
+led Underglow LED 8
+led Underglow LED 9
+led Underglow LED 10
+led Underglow LED 11
+led Underglow LED 12
+led Underglow LED 13
+led Underglow LED 14
+led Underglow LED 15
+led Underglow LED 16
+led Logo LED
+iO 65 0012
+iO 65 00c081
+iO 65 00c08101
+fO 65 00c0810000000165c9000266ca000367cb000468cc000569cd00066ace00076bcf00086cd000096dd1000a6ed2000b6fd3000c70d4000d71d5000e72d6000f73d7
+fO 65 00c0810100001074d8001175d9001276da
+device AuraMonitor 198c 0000 TEST Test
+zone 3 Backlight
+led Backlight LED 1
+led Backlight LED 2
+led Backlight LED 3
+fF 8 0302a1801001
+fF 8 0302a18011c9
+fF 8 0302a1801265
+fF 8 0302a1801302
+fF 8 0302a18014ca
+fF 8 0302a1801566
+fF 8 0302a1801603
+fF 8 0302a18017cb
+fF 8 0302a1801867
+fF 8 0302a180a001
+device AuraMonitor 19bb 0000 TEST Test
+zone 3 Backlight
+led Backlight LED 1
+led Backlight LED 2
+led Backlight LED 3
+fF 8 0302a1801001
+fF 8 0302a18011c9
+fF 8 0302a1801265
+fF 8 0302a1801302
+fF 8 0302a18014ca
+fF 8 0302a1801566
+fF 8 0302a1801603
+fF 8 0302a18017cb
+fF 8 0302a1801867
+fF 8 0302a180a001
+device AuraMonitor 1919 0000 TEST Test
+zone 3 Backlight
+led Backlight LED 1
+led Backlight LED 2
+led Backlight LED 3
+fF 8 0302a1800001
+fF 8 0302a18001c9
+fF 8 0302a1800265
+fF 8 0302a1800302
+fF 8 0302a18004ca
+fF 8 0302a1800566
+fF 8 0302a1800603
+fF 8 0302a18007cb
+fF 8 0302a1800867
+fF 8 0302a180a001
+device AuraMonitor 1933 0000 TEST Test
+zone 3 Backlight
+led Backlight LED 1
+led Backlight LED 2
+led Backlight LED 3
+fF 8 0302a1801001
+fF 8 0302a18011c9
+fF 8 0302a1801265
+fF 8 0302a1801302
+fF 8 0302a18014ca
+fF 8 0302a1801566
+fF 8 0302a1801603
+fF 8 0302a18017cb
+fF 8 0302a1801867
+fF 8 0302a180a001
+device AuraMonitor 1968 0000 TEST Test
+zone 3 Backlight
+led Backlight LED 1
+led Backlight LED 2
+led Backlight LED 3
+fF 8 0302a18020
+fF 8 0302a18030
+fF 8 0302a1801001
+fF 8 0302a18011c9
+fF 8 0302a1801265
+fF 8 0302a1801302
+fF 8 0302a18014ca
+fF 8 0302a1801566
+fF 8 0302a1801603
+fF 8 0302a18017cb
+fF 8 0302a1801867
+fF 8 0302a180a001
+device AuraMonitor 19b9 0000 TEST Test
+zone 3 Backlight
+led Backlight LED 1
+led Backlight LED 2
+led Backlight LED 3
+fF 8 0302a18020
+fF 8 0302a18030
+fF 8 0302a1801001
+fF 8 0302a18011c9
+fF 8 0302a1801265
+fF 8 0302a1801302
+fF 8 0302a18014ca
+fF 8 0302a1801566
+fF 8 0302a1801603
+fF 8 0302a18017cb
+fF 8 0302a1801867
+fF 8 0302a180a001
+device RogMonitor 1ba3 0000 TEST Test
+zone 5 Monitor
+led LED 0
+led LED 1
+led LED 2
+led LED 3
+led LED 4
+iO 65 ecb0
+iO 65 ec35000000ff000001
+iO 65 ec40840005
+fO 65 ec408400050165c90266ca0367cb0468cc0569cd
+device Motherboard 19af 0003 TEST ASUS TEST
+zone 3 Aura Mainboard
+led Aura Mainboard, LED 1
+led Aura Mainboard, RGB Header 1
+led Aura Mainboard, RGB Header 2
+iO 65 ec82
+iO 65 ecb0
+iO 65 ec52530001
+iO 65 ec35000000ff
+fO 65 ec408400030165c90266ca0367cb
+device Motherboard 19af 0019 TEST ASUS TEST
+zone 25 Aura Mainboard
+led Aura Mainboard, LED 1
+led Aura Mainboard, LED 2
+led Aura Mainboard, LED 3
+led Aura Mainboard, LED 4
+led Aura Mainboard, LED 5
+led Aura Mainboard, LED 6
+led Aura Mainboard, LED 7
+led Aura Mainboard, LED 8
+led Aura Mainboard, LED 9
+led Aura Mainboard, LED 10
+led Aura Mainboard, LED 11
+led Aura Mainboard, LED 12
+led Aura Mainboard, LED 13
+led Aura Mainboard, LED 14
+led Aura Mainboard, LED 15
+led Aura Mainboard, LED 16
+led Aura Mainboard, LED 17
+led Aura Mainboard, LED 18
+led Aura Mainboard, LED 19
+led Aura Mainboard, LED 20
+led Aura Mainboard, LED 21
+led Aura Mainboard, LED 22
+led Aura Mainboard, LED 23
+led Aura Mainboard, RGB Header 1
+led Aura Mainboard, RGB Header 2
+iO 65 ec82
+iO 65 ecb0
+iO 65 ec52530001
+iO 65 ec35000000ff
+fO 65 ec400400140165c90266ca0367cb0468cc0569cd066ace076bcf086cd0096dd10a6ed20b6fd30c70d40d71d50e72d60f73d71074d81175d91276da1377db1478dc
+fO 65 ec408414051579dd167ade177bdf187ce0197de1
+device StrixLc 879e 0000 TEST Test
+zone 4 Test Zone 0
+led Test Zone 0 LED 0
+led Test Zone 0 LED 1
+led Test Zone 0 LED 2
+led Test Zone 0 LED 3
+iO 65 ec82
+iO 65 ecb0
+iO 65 ec3b00ff
+fO 65 ec4000ff040165c90266ca0367cb0468cc7710f3
+device RyuoAio 1887 0000 TEST Test
+zone 12 Test Zone 0
+led Test Zone 0 LED 0
+led Test Zone 0 LED 1
+led Test Zone 0 LED 2
+led Test Zone 0 LED 3
+led Test Zone 0 LED 4
+led Test Zone 0 LED 5
+led Test Zone 0 LED 6
+led Test Zone 0 LED 7
+led Test Zone 0 LED 8
+led Test Zone 0 LED 9
+led Test Zone 0 LED 10
+led Test Zone 0 LED 11
+iO 65 ec82
+iO 65 ecb0
+iO 65 ec3b0022ff
+fO 65 ec4080000c0165c90266ca0367cb0468cc0569cd066ace076bcf086cd0096dd10a6ed20b6fd30c70d4
+device Ally 1abe 0000 TEST Test
+zone 2 Left Stick
+zone 2 Right Stick
+led Left Stick LED 0
+led Left Stick LED 1
+led Right Stick LED 0
+led Right Stick LED 1
+iF 64 5db9
+iF 64 5d4153555320546563682e496e632e
+iF 64 5abac5c403
+iF 64 5ad1080c
+fF 64 5ad1080c0165c90266ca0367cb0468cc
+device AuraCore 1854 005d TEST ASUS Aura Keyboard
+zone 4 Keyboard
+led Keyboard 1
+led Keyboard 2
+led Keyboard 3
+led Keyboard 4
+iF 17 5db30100000000ff
+iF 17 5db5
+iF 17 5db4
+iF 17 5db30200000000ff
+iF 17 5db5
+iF 17 5db4
+iF 17 5db30300000000ff
+iF 17 5db5
+iF 17 5db4
+iF 17 5db30400000000ff
+iF 17 5db5
+iF 17 5db4
+fF 17 5db301000165c9ff
+fF 17 5db5
+fF 17 5db4
+fF 17 5db302000266caff
+fF 17 5db5
+fF 17 5db4
+fF 17 5db303000367cbff
+fF 17 5db5
+fF 17 5db4
+fF 17 5db304000468ccff
+fF 17 5db5
+fF 17 5db4
+device AuraCore 1854 005e TEST ASUS Aura GA15DH
+zone 20 GA15DH
+led GA15DH 1
+led GA15DH 2
+led GA15DH 3
+led GA15DH 4
+led GA15DH 5
+led GA15DH 6
+led GA15DH 7
+led GA15DH 8
+led GA15DH 9
+led GA15DH 10
+led GA15DH 11
+led GA15DH 12
+led GA15DH 13
+led GA15DH 14
+led GA15DH 15
+led GA15DH 16
+led GA15DH 17
+led GA15DH 18
+led GA15DH 19
+led GA15DH 20
+iF 64 5e4153555320546563682e496e632e
+iF 64 5e0520310010
+iF 64 5ebcd0
+iF 64 5ebcd00102000010
+iF 64 5ebcd00102000104
+fF 64 5ebcd00102000010000165c90266ca0367cb0468cc0569cd066ace076bcf086cd0096dd10a6ed20b6fd30c70d40d71d50e72d60f73d71074d8
+fF 64 5ebcd00102000104001175d91276da1377db1478dc
+device AuraCoreLaptop 19b6 0001 G533ZM G533ZM
+zone 83 Keyboard
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Media Play/Pause
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: ]
+led Key: \ (ANSI)
+led Key: Media Stop
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: Enter
+led Key: Media Previous
+led Key: Left Shift
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Up Arrow
+led Key: Right Shift
+led Key: Media Next
+led Key: Left Control
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Right Fn
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Key: Menu
+led Key: Right Control
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010
+fF 64 5dbc000101011010000000000000000000000000000000000165c90000000266ca0367cb0468cc0569cd000000066ace076bcf086cd0096dd1
+fF 64 5dbc000101012010000000000a6ed20b6fd30c70d40d71d50e72d60000000000000000000000000f73d71074d81175d91276da1377db1478dc
+fF 64 5dbc000101013010001579dd167ade177bdf187ce0197de11a7ee21b7fe31c80e40000000000001d81e50000000000000000000000001e82e6
+fF 64 5dbc000101014010001f83e72084e82185e92286ea2387eb2488ec2589ed268aee278bef288cf0298df12a8ef22b8ff30000000000002c90f4
+fF 64 5dbc000101015010000000000000000000000000002d91f52e92f62f93f73094f83195f93296fa3397fb3498fc3599fd369afe379bff389c
+fF 64 5dbc00010101601000000000000000399d010000003a9e020000000000000000000000003b9f030000003ca0043da1053ea2063fa30740a408
+fF 64 5dbc0001010170100041a50942a60a43a70b44a80c45a90d00000000000047ab0f00000048ac1000000000000000000000000049ad11
+fF 64 5dbc000101018010004aae124baf130000004cb0140000000000000000004db11552b61a53b71b00000046aa0e
+fF 64 5dbc000101019010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004fb317
+fF 64 5dbc00010101a0070050b41851b519
+fF 64 5dbc000104
+device AuraCoreLaptop 19b6 0002 G533ZM G533ZM
+zone 84 Keyboard
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Media Play/Pause
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: ]
+led Key: Media Stop
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: #
+led Key: Enter
+led Key: Media Previous
+led Key: Left Shift
+led Key: \ (ISO)
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Up Arrow
+led Key: Right Shift
+led Key: Media Next
+led Key: Left Control
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Right Fn
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Key: Menu
+led Key: Right Control
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010
+fF 64 5dbc000101011010000000000000000000000000000000000165c90000000266ca0367cb0468cc0569cd000000066ace076bcf086cd0096dd1
+fF 64 5dbc000101012010000000000a6ed20b6fd30c70d40d71d50e72d60000000000000000000000000f73d71074d81175d91276da1377db1478dc
+fF 64 5dbc000101013010001579dd167ade177bdf187ce0197de11a7ee21b7fe31c80e40000000000001d81e50000000000000000000000001e82e6
+fF 64 5dbc000101014010001f83e72084e82185e92286ea2387eb2488ec2589ed268aee278bef288cf0298df12a8ef20000000000000000002b8ff3
+fF 64 5dbc000101015010000000000000000000000000002c90f42d91f52e92f62f93f73094f83195f93296fa3397fb3498fc3599fd369afe379bff
+fF 64 5dbc00010101601000389c00000000399d010000003a9e020000000000000000000000003b9f033ca0043da1053ea2063fa30740a40841a509
+fF 64 5dbc0001010170100042a60a43a70b44a80c45a90d46aa0e00000000000048ac1000000049ad110000000000000000000000004aae12
+fF 64 5dbc000101018010004baf134cb0140000004db1150000000000000000004eb21653b71b54b81c00000047ab0f
+fF 64 5dbc0001010190100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000050b418
+fF 64 5dbc00010101a0070051b51952b61a
+fF 64 5dbc000104
+device AuraCoreLaptop 19b6 0001 G533ZW G533ZW
+zone 89 Keyboard
+zone 3 Lid
+zone 6 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Mic On / Off
+led Hyperfan
+led Armoury Crate
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Media Play/Pause
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: ]
+led Key: \ (ANSI)
+led Key: Media Stop
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: Enter
+led Key: Media Previous
+led Key: Left Shift
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Right Shift
+led Key: Media Next
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Right Control
+led Key: Up Arrow
+led Key: Print Screen
+led Keystone
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Logo
+led Vertical Cut Left
+led Vertical Cut Right
+led Lightbar L1
+led Lightbar L2
+led Lightbar L3
+led Lightbar R3
+led Lightbar R2
+led Lightbar R1
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da1377db0000000000000000000000001478dc1579dd167ade177bdf187ce0197de1
+fF 64 5dbc000101013010001a7ee21b7fe31c80e41d81e51e82e61f83e72084e82185e90000000000002286ea0000000000000000000000002387eb
+fF 64 5dbc000101014010002488ec2589ed268aee278bef288cf0298df12a8ef22b8ff32c90f42d91f52e92f62f93f73094f80000000000003195f9
+fF 64 5dbc000101015010000000000000000000000000003296fa3397fb3498fc3599fd369afe379bff389c00399d013a9e023b9f033ca0043da105
+fF 64 5dbc000101016010000000000000003ea2060000003fa30700000000000000000000000040a40800000041a50942a60a43a70b44a80c45a90d
+fF 64 5dbc0001010170100046aa0e47ab0f48ac1049ad114aae120000000000004baf130000004cb0140000000000000000000000004db1154eb216
+fF 64 5dbc000101018010004fb31750b41800000051b51900000000000000000052b61a00000053b71b00000054b81c00000000000055b91d
+fF 64 5dbc0001010190100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000057bb1f
+fF 64 5dbc00010101a0070058bc2059bd21
+fF 64 5dbc000104000000005abe2200000062c62a61c52960c4285fc3275ec2265dc12556ba1e5bbf235cc024
+device AuraCoreLaptop 19b6 0002 G533ZW G533ZW
+zone 90 Keyboard
+zone 3 Lid
+zone 6 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Mic On / Off
+led Hyperfan
+led Armoury Crate
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Media Play/Pause
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: ]
+led Key: Media Stop
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: #
+led Key: Enter
+led Key: Media Previous
+led Key: Left Shift
+led Key: \ (ISO)
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Right Shift
+led Key: Media Next
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Right Control
+led Key: Up Arrow
+led Key: Print Screen
+led Keystone
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Logo
+led Vertical Cut Left
+led Vertical Cut Right
+led Lightbar L1
+led Lightbar L2
+led Lightbar L3
+led Lightbar R3
+led Lightbar R2
+led Lightbar R1
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da1377db0000000000000000000000001478dc1579dd167ade177bdf187ce0197de1
+fF 64 5dbc000101013010001a7ee21b7fe31c80e41d81e51e82e61f83e72084e82185e90000000000002286ea0000000000000000000000002387eb
+fF 64 5dbc000101014010002488ec2589ed268aee278bef288cf0298df12a8ef22b8ff32c90f42d91f52e92f62f93f70000000000000000003094f8
+fF 64 5dbc000101015010000000000000000000000000003195f93296fa3397fb3498fc3599fd369afe379bff389c00399d013a9e023b9f033ca004
+fF 64 5dbc000101016010003da1050000003ea2060000003fa30700000000000000000000000040a40841a50942a60a43a70b44a80c45a90d46aa0e
+fF 64 5dbc0001010170100047ab0f48ac1049ad114aae124baf130000000000004cb0140000004db1150000000000000000000000004eb2164fb317
+fF 64 5dbc0001010180100050b41851b51900000052b61a00000000000000000053b71b00000054b81c00000055b91d00000000000056ba1e
+fF 64 5dbc0001010190100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000058bc20
+fF 64 5dbc00010101a0070059bd215abe22
+fF 64 5dbc000104000000005bbf2300000063c72b62c62a61c52960c4285fc3275ec22657bb1f5cc0245dc125
+device AuraCoreLaptop 19b6 0001 G713RW G713RW
+zone 103 Keyboard
+zone 6 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Key: Media Mute
+led Key: Fan
+led Key: ROG
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: Pause/Break
+led Key: Print Screen
+led Key: Home
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Num Lock
+led Key: Number Pad /
+led Key: Number Pad *
+led Key: Number Pad -
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: ]
+led Key: \ (ANSI)
+led Key: Number Pad 7
+led Key: Number Pad 8
+led Key: Number Pad 9
+led Key: Number Pad +
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: Enter
+led Key: Number Pad 4
+led Key: Number Pad 5
+led Key: Number Pad 6
+led Key: Left Shift
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Right Shift
+led Key: Number Pad 1
+led Key: Number Pad 2
+led Key: Number Pad 3
+led Key: Number Pad Enter
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Right Control
+led Key: Up Arrow
+led Key: Number Pad 0
+led Key: Number Pad .
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Lightbar L1
+led Lightbar L2
+led Lightbar L3
+led Lightbar R3
+led Lightbar R2
+led Lightbar R1
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da0000001377db1478dc1579dd167ade177bdf187ce0197de11a7ee21b7fe31c80e4
+fF 64 5dbc000101013010001d81e51e82e61f83e72084e82185e92286ea2387eb0000002488ec0000000000002589ed268aee278bef288cf0298df1
+fF 64 5dbc000101014010002a8ef22b8ff32c90f42d91f52e92f62f93f73094f83195f93296fa3397fb3498fc3599fd369afe
+fF 64 5dbc00010101501000379bff389c00399d013a9e023b9f033ca0043da1053ea2063fa30740a40841a50942a60a43a70b44a80c45a90d46aa0e
+fF 64 5dbc0001010160100000000000000047ab0f00000000000048ac1049ad114aae120000004baf130000004cb0144db1154eb2164fb31750b418
+fF 64 5dbc0001010170100051b51952b61a53b71b54b81c55b91d00000000000056ba1e00000000000057bb1f58bc2059bd215abe225bbf235cc024
+fF 64 5dbc000101018010005dc1255ec2260000005fc32700000000000000000060c42800000061c52900000062c62a
+fF 64 5dbc0001010190100063c72b64c82c00000000000000000000000000000000000000000000000000000000000000000000000000000065c92d
+fF 64 5dbc00010101a0070066ca2e67cb2f
+fF 64 5dbc000104000000000000000000006dd1356cd0346bcf336ace3269cd3168cc30
+device AuraCoreLaptop 19b6 0002 G713RW G713RW
+zone 105 Keyboard
+zone 6 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Key: Media Mute
+led Key: Fan
+led Key: ROG
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: Pause/Break
+led Key: Print Screen
+led Key: Home
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Num Lock
+led Key: Number Pad /
+led Key: Number Pad *
+led Key: Number Pad -
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: \ (ANSI)
+led Key: ]
+led Key: Number Pad 7
+led Key: Number Pad 8
+led Key: Number Pad 9
+led Key: Number Pad +
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: #
+led Key: Enter
+led Key: Number Pad 4
+led Key: Number Pad 5
+led Key: Number Pad 6
+led Key: Left Shift
+led Key: \ (ISO)
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Right Shift
+led Key: Number Pad 1
+led Key: Number Pad 2
+led Key: Number Pad 3
+led Key: Number Pad Enter
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Right Control
+led Key: Up Arrow
+led Key: Number Pad 0
+led Key: Number Pad .
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Lightbar L1
+led Lightbar L2
+led Lightbar L3
+led Lightbar R3
+led Lightbar R2
+led Lightbar R1
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da0000001377db1478dc1579dd167ade177bdf187ce0197de11a7ee21b7fe31c80e4
+fF 64 5dbc000101013010001d81e51e82e61f83e72084e82185e92286ea2387eb0000002488ec0000000000002589ed268aee278bef288cf0298df1
+fF 64 5dbc000101014010002a8ef22b8ff32c90f42d91f52e92f62f93f73094f83195f93296fa3397fb3498fc369afe3599fd
+fF 64 5dbc00010101501000379bff389c00399d013a9e023b9f033ca0043da1053ea2063fa30740a40841a50942a60a43a70b44a80c45a90d46aa0e
+fF 64 5dbc0001010160100047ab0f00000048ac1000000000000049ad114aae124baf130000004cb0144db1154eb2164fb31750b41851b51952b61a
+fF 64 5dbc0001010170100053b71b54b81c55b91d56ba1e57bb1f00000000000058bc2000000000000059bd215abe225bbf235cc0245dc1255ec226
+fF 64 5dbc000101018010005fc32760c42800000061c52900000000000000000062c62a00000063c72b00000064c82c
+fF 64 5dbc0001010190100065c92d66ca2e00000000000000000000000000000000000000000000000000000000000000000000000000000067cb2f
+fF 64 5dbc00010101a0070068cc3069cd31
+fF 64 5dbc000104000000000000000000006fd3376ed2366dd1356cd0346bcf336ace32
+device AuraCoreLaptop 19b6 0001 G814JV G814JV
+zone 104 Keyboard
+zone 4 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Key: Media Mute
+led Key: Fan
+led Key: ROG
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: Pause/Break
+led Key: Print Screen
+led Key: Home
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Num Lock
+led Key: Number Pad /
+led Key: Number Pad *
+led Key: Number Pad -
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: ]
+led Key: \ (ANSI)
+led Key: Number Pad 7
+led Key: Number Pad 8
+led Key: Number Pad 9
+led Key: Number Pad +
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: Enter
+led Key: Number Pad 4
+led Key: Number Pad 5
+led Key: Number Pad 6
+led Key: Left Shift
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Right Shift
+led Key: Up Arrow
+led Key: Number Pad 1
+led Key: Number Pad 2
+led Key: Number Pad 3
+led Key: Number Pad Enter
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Print Screen
+led Key: Right Control
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Key: Number Pad 0
+led Key: Number Pad .
+led Lightbar L1
+led Lightbar L2
+led Lightbar R2
+led Lightbar R1
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da0000001377db1478dc1579dd167ade177bdf187ce0197de11a7ee21b7fe31c80e4
+fF 64 5dbc000101013010001d81e51e82e61f83e72084e82185e92286ea2387eb0000002488ec0000000000002589ed268aee278bef288cf0298df1
+fF 64 5dbc000101014010002a8ef22b8ff32c90f42d91f52e92f62f93f73094f83195f93296fa3397fb3498fc3599fd369afe
+fF 64 5dbc00010101501000379bff389c00399d013a9e023b9f033ca0043da1053ea2063fa30740a40841a50942a60a43a70b44a80c45a90d46aa0e
+fF 64 5dbc0001010160100000000000000047ab0f00000000000048ac1049ad114aae120000004baf130000004cb0144db1154eb2164fb31750b418
+fF 64 5dbc0001010170100051b51952b61a53b71b54b81c55b91d00000000000056ba1e00000057bb1f58bc2059bd215abe225bbf235cc0245dc125
+fF 64 5dbc000101018010005ec2265fc32700000060c42800000000000000000061c52962c62a63c72b00000000000000000064c82c65c92d66ca2e
+fF 64 5dbc0001010190100067cb2f68cc30
+fF 64 5dbc00010101a007
+fF 64 5dbc000104000000000000000000006cd0346bcf330000006ace3269cd31
+device AuraCoreLaptop 19b6 0002 G814JV G814JV
+zone 106 Keyboard
+zone 4 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Key: Media Mute
+led Key: Fan
+led Key: ROG
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: Pause/Break
+led Key: Print Screen
+led Key: Home
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Num Lock
+led Key: Number Pad /
+led Key: Number Pad *
+led Key: Number Pad -
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: \ (ANSI)
+led Key: ]
+led Key: Number Pad 7
+led Key: Number Pad 8
+led Key: Number Pad 9
+led Key: Number Pad +
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: #
+led Key: Enter
+led Key: Number Pad 4
+led Key: Number Pad 5
+led Key: Number Pad 6
+led Key: Left Shift
+led Key: \ (ISO)
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Right Shift
+led Key: Up Arrow
+led Key: Number Pad 1
+led Key: Number Pad 2
+led Key: Number Pad 3
+led Key: Number Pad Enter
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Print Screen
+led Key: Right Control
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Key: Number Pad 0
+led Key: Number Pad .
+led Lightbar L1
+led Lightbar L2
+led Lightbar R2
+led Lightbar R1
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da0000001377db1478dc1579dd167ade177bdf187ce0197de11a7ee21b7fe31c80e4
+fF 64 5dbc000101013010001d81e51e82e61f83e72084e82185e92286ea2387eb0000002488ec0000000000002589ed268aee278bef288cf0298df1
+fF 64 5dbc000101014010002a8ef22b8ff32c90f42d91f52e92f62f93f73094f83195f93296fa3397fb3498fc369afe3599fd
+fF 64 5dbc00010101501000379bff389c00399d013a9e023b9f033ca0043da1053ea2063fa30740a40841a50942a60a43a70b44a80c45a90d46aa0e
+fF 64 5dbc0001010160100047ab0f00000048ac1000000000000049ad114aae124baf130000004cb0144db1154eb2164fb31750b41851b51952b61a
+fF 64 5dbc0001010170100053b71b54b81c55b91d56ba1e57bb1f00000000000058bc2000000059bd215abe225bbf235cc0245dc1255ec2265fc327
+fF 64 5dbc0001010180100060c42861c52900000062c62a00000000000000000063c72b64c82c65c92d00000000000000000066ca2e67cb2f68cc30
+fF 64 5dbc0001010190100069cd316ace32
+fF 64 5dbc00010101a007
+fF 64 5dbc000104000000000000000000006ed2366dd1350000006cd0346bcf33
+device AuraCoreLaptop 19b6 0001 G614JZ G614JZ
+zone 88 Keyboard
+zone 4 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Key: Media Mute
+led Key: Fan
+led Key: ROG
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Media Play/Pause
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: ]
+led Key: \ (ANSI)
+led Key: Media Stop
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: Enter
+led Key: Media Previous
+led Key: Left Shift
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Up Arrow
+led Key: Right Shift
+led Key: Media Next
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Print Screen
+led Key: Right Control
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Lightbar L1
+led Lightbar R1
+led Lightbar L2
+led Lightbar R2
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da1377db0000000000000000000000001478dc1579dd167ade177bdf187ce0197de1
+fF 64 5dbc000101013010001a7ee21b7fe31c80e41d81e51e82e61f83e72084e82185e90000000000002286ea0000000000000000000000002387eb
+fF 64 5dbc000101014010002488ec2589ed268aee278bef288cf0298df12a8ef22b8ff32c90f42d91f52e92f62f93f73094f80000000000003195f9
+fF 64 5dbc000101015010000000000000000000000000003296fa3397fb3498fc3599fd369afe379bff389c00399d013a9e023b9f033ca0043da105
+fF 64 5dbc000101016010000000000000003ea2060000003fa30700000000000000000000000040a40800000041a50942a60a43a70b44a80c45a90d
+fF 64 5dbc0001010170100046aa0e47ab0f48ac1049ad114aae120000000000004cb0144baf134db1150000000000000000000000004eb2164fb317
+fF 64 5dbc0001010180100050b41851b51900000052b61a00000000000000000053b71b54b81c55b91d00000000000056ba1e57bb1f58bc20
+fF 64 5dbc000101019010
+fF 64 5dbc00010101a007
+fF 64 5dbc000104000000000000000000005abe225cc0240000005bbf2359bd21
+device AuraCoreLaptop 19b6 0002 G614JZ G614JZ
+zone 90 Keyboard
+zone 4 Lightbar
+led Key: Media Volume -
+led Key: Media Volume +
+led Key: Media Mute
+led Key: Fan
+led Key: ROG
+led Key: Escape
+led Key: F1
+led Key: F2
+led Key: F3
+led Key: F4
+led Key: F5
+led Key: F6
+led Key: F7
+led Key: F8
+led Key: F9
+led Key: F10
+led Key: F11
+led Key: F12
+led Key: Delete
+led Key: `
+led Key: 1
+led Key: 2
+led Key: 3
+led Key: 4
+led Key: 5
+led Key: 6
+led Key: 7
+led Key: 8
+led Key: 9
+led Key: 0
+led Key: -
+led Key: =
+led Key: Backspace
+led Key: Media Play/Pause
+led Key: Tab
+led Key: Q
+led Key: W
+led Key: E
+led Key: R
+led Key: T
+led Key: Y
+led Key: U
+led Key: I
+led Key: O
+led Key: P
+led Key: [
+led Key: \ (ANSI)
+led Key: ]
+led Key: Media Stop
+led Key: Caps Lock
+led Key: A
+led Key: S
+led Key: D
+led Key: F
+led Key: G
+led Key: H
+led Key: J
+led Key: K
+led Key: L
+led Key: ;
+led Key: '
+led Key: #
+led Key: Enter
+led Key: Media Previous
+led Key: Left Shift
+led Key: \ (ISO)
+led Key: Z
+led Key: X
+led Key: C
+led Key: V
+led Key: B
+led Key: N
+led Key: M
+led Key: ,
+led Key: .
+led Key: /
+led Key: Up Arrow
+led Key: Right Shift
+led Key: Media Next
+led Key: Left Control
+led Key: Left Fn
+led Key: Left Windows
+led Key: Left Alt
+led Key: Space
+led Key: Right Alt
+led Key: Print Screen
+led Key: Right Control
+led Key: Left Arrow
+led Key: Down Arrow
+led Key: Right Arrow
+led Lightbar L1
+led Lightbar R1
+led Lightbar L2
+led Lightbar R2
+iF 64 5dbd010f0603
+iF 64 5dbc
+iF 64 5d0520310010
+iF 64 5dbac5c403
+iF 64 5dbc
+fF 64 5dbc000101010010000000000000000165c90266ca0367cb0468cc0569cd
+fF 64 5dbc00010101101000000000000000000000000000000000066ace000000076bcf086cd0096dd10a6ed20000000b6fd30c70d40d71d50e72d6
+fF 64 5dbc000101012010000000000f73d71074d81175d91276da1377db0000000000000000000000001478dc1579dd167ade177bdf187ce0197de1
+fF 64 5dbc000101013010001a7ee21b7fe31c80e41d81e51e82e61f83e72084e82185e90000000000002286ea0000000000000000000000002387eb
+fF 64 5dbc000101014010002488ec2589ed268aee278bef288cf0298df12a8ef22b8ff32c90f42d91f52e92f63094f82f93f70000000000003195f9
+fF 64 5dbc000101015010000000000000000000000000003296fa3397fb3498fc3599fd369afe379bff389c00399d013a9e023b9f033ca0043da105
+fF 64 5dbc000101016010003ea2060000003fa30700000040a40800000000000000000000000041a50942a60a43a70b44a80c45a90d46aa0e47ab0f
+fF 64 5dbc0001010170100048ac1049ad114aae124baf134cb0140000000000004eb2164db1154fb31700000000000000000000000050b41851b519
+fF 64 5dbc0001010180100052b61a53b71b00000054b81c00000000000000000055b91d56ba1e57bb1f00000000000058bc2059bd215abe22
+fF 64 5dbc000101019010
+fF 64 5dbc00010101a007
+fF 64 5dbc000104000000000000000000005cc0245ec2260000005dc1255bbf23
+device Cerberus 2047 0000 TEST Test
+zone 105 Keyboard
+led Key: Escape
+led Key: `
+led Key: Tab
+led Key: Caps Lock
+led Key: Left Shift
+led Key: Left Control
+led Key: 1
+led Key: \ (ISO)
+led Key: Left Windows
+led Key: F1
+led Key: 2
+led Key: Q
+led Key: A
+led Key: Z
+led Key: Left Alt
+led Key: F2
+led Key: 3
+led Key: W
+led Key: S
+led Key: X
+led Key: F3
+led Key: 4
+led Key: E
+led Key: D
+led Key: C
+led Key: F4
+led Key: 5
+led Key: R
+led Key: F
+led Key: V
+led Key: 6
+led Key: T
+led Key: G
+led Key: B
+led Key: Space
+led Key: F5
+led Key: 7
+led Key: Y
+led Key: H
+led Key: N
+led Key: F6
+led Key: 8
+led Key: U
+led Key: J
+led Key: M
+led Key: F7
+led Key: 9
+led Key: I
+led Key: K
+led Key: ,
+led Key: F8
+led Key: 0
+led Key: O
+led Key: L
+led Key: .
+led Key: Right Alt
+led Key: F9
+led Key: -
+led Key: P
+led Key: ;
+led Key: /
+led Key: Right Fn
+led Key: F10
+led Key: =
+led Key: [
+led Key: '
+led Key: Menu
+led Key: F11
+led Key: Backspace
+led Key: ]
+led Key: #
+led Key: Right Shift
+led Key: F12
+led Key: Enter (ISO)
+led Key: Right Control
+led Key: Print Screen
+led Key: Insert
+led Key: Delete
+led Key: Left Arrow
+led Key: Scroll Lock
+led Key: Home
+led Key: End
+led Key: Up Arrow
+led Key: Down Arrow
+led Key: Pause/Break
+led Key: Page Up
+led Key: Page Down
+led Key: Right Arrow
+led Key: Num Lock
+led Key: Number Pad 7
+led Key: Number Pad 4
+led Key: Number Pad 1
+led Key: Number Pad 0
+led Key: Number Pad /
+led Key: Number Pad 8
+led Key: Number Pad 5
+led Key: Number Pad 2
+led Key: Number Pad *
+led Key: Number Pad 9
+led Key: Number Pad 6
+led Key: Number Pad 3
+led Key: Number Pad .
+led Key: Number Pad -
+led Key: Number Pad +
+led Key: Number Pad Enter
+iF 8 070301
+iF 8 070e01
+iF 8 070e0101
+iF 8 070e0102
+iF 8 070e0103
+iF 8 070a010701
+iF 8 070b0107
+iF 8 070c0104
+fF 8 070d010b0165c9
+fF 8 070d010e0266ca
+fF 8 070d01090367cb
+fF 8 070d01110468cc
+fF 8 070d01790569cd
+fF 8 070d0106066ace
+fF 8 070d010f076bcf
+fF 8 070d0113086cd0
+fF 8 070d017c096dd1
+fF 8 070d01160a6ed2
+fF 8 070d01170b6fd3
+fF 8 070d01080c70d4
+fF 8 070d010a0d71d5
+fF 8 070d010c0e72d6
+fF 8 070d014b0f73d7
+fF 8 070d011e1074d8
+fF 8 070d011f1175d9
+fF 8 070d01101276da
+fF 8 070d01121377db
+fF 8 070d01141478dc
+fF 8 070d01191579dd
+fF 8 070d0127167ade
+fF 8 070d0118177bdf
+fF 8 070d011a187ce0
+fF 8 070d011c197de1
+fF 8 070d011b1a7ee2
+fF 8 070d01261b7fe3
+fF 8 070d01201c80e4
+fF 8 070d01221d81e5
+fF 8 070d01241e82e6
+fF 8 070d012e1f83e7
+fF 8 070d01212084e8
+fF 8 070d01232185e9
+fF 8 070d01252286ea
+fF 8 070d015b2387eb
+fF 8 070d01072488ec
+fF 8 070d012f2589ed
+fF 8 070d0129268aee
+fF 8 070d012b278bef
+fF 8 070d012d288cf0
+fF 8 070d0133298df1
+fF 8 070d01372a8ef2
+fF 8 070d01282b8ff3
+fF 8 070d012a2c90f4
+fF 8 070d012c2d91f5
+fF 8 070d01392e92f6
+fF 8 070d013f2f93f7
+fF 8 070d01303094f8
+fF 8 070d01323195f9
+fF 8 070d01343296fa
+fF 8 070d013e3397fb
+fF 8 070d01473498fc
+fF 8 070d01383599fd
+fF 8 070d013a369afe
+fF 8 070d013c379bff
+fF 8 070d014d389c
+fF 8 070d0156399d01
+fF 8 070d01463a9e02
+fF 8 070d01403b9f03
+fF 8 070d01423ca004
+fF 8 070d01453da105
+fF 8 070d017d3ea206
+fF 8 070d01573fa307
+fF 8 070d013640a408
+fF 8 070d014141a509
+fF 8 070d014342a60a
+fF 8 070d013d43a70b
+fF 8 070d015344a80c
+fF 8 070d015145a90d
+fF 8 070d013146aa0e
+fF 8 070d014447ab0f
+fF 8 070d017a48ac10
+fF 8 070d015549ad11
+fF 8 070d01544aae12
+fF 8 070d01044baf13
+fF 8 070d014f4cb014
+fF 8 070d01664db115
+fF 8 070d015e4eb216
+fF 8 070d01754fb317
+fF 8 070d014850b418
+fF 8 070d017651b519
+fF 8 070d017752b61a
+fF 8 070d017353b71b
+fF 8 070d015d54b81c
+fF 8 070d010055b91d
+fF 8 070d016e56ba1e
+fF 8 070d016f57bb1f
+fF 8 070d016558bc20
+fF 8 070d015c59bd21
+fF 8 070d01585abe22
+fF 8 070d01595bbf23
+fF 8 070d015a5cc024
+fF 8 070d01635dc125
+fF 8 070d01645ec226
+fF 8 070d01605fc327
+fF 8 070d016160c428
+fF 8 070d016261c529
+fF 8 070d016c62c62a
+fF 8 070d016863c72b
+fF 8 070d016964c82c
+fF 8 070d016a65c92d
+fF 8 070d016b66ca2e
+fF 8 070d016d67cb2f
+fF 8 070d017068cc30
+fF 8 070d017269cd31
+fF 8 070d01ff

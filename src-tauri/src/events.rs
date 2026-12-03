@@ -3,7 +3,7 @@
 
 use tauri::{AppHandle, Emitter};
 
-use crate::dto::{app::InitStatus, games::OpenGameConfig};
+use crate::dto::app::InitStatus;
 
 /// The backend state changed (profile, effect, battery...), the frontend should reload it.
 pub fn emit_state_changed(app: &AppHandle) {
@@ -14,13 +14,9 @@ pub fn emit_status_changed(app: &AppHandle, status: InitStatus) {
     let _ = app.emit("status_changed", status);
 }
 
-/// Opens one of the dialogs: `games` or `fans`.
-pub fn emit_show_view(app: &AppHandle, view: String) {
-    let _ = app.emit("show_view", view);
-}
-
-pub fn emit_open_game_config(app: &AppHandle, payload: OpenGameConfig) {
-    let _ = app.emit("open_game_config", payload);
+/// A game is waiting for the games window, which gets it with `take_pending_game`.
+pub fn emit_open_game_config(app: &AppHandle) {
+    let _ = app.emit("open_game_config", ());
 }
 
 /// The list of games changed (a game started or stopped, or a new one was configured).

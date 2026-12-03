@@ -9,7 +9,6 @@ pub const PLUGIN_VERSION: &str = env!("RPT_PLUGIN_VERSION");
 
 pub const LOG_FILE_NAME: &str = APP_NAME;
 pub const LOG_RUNNER_FILE_NAME: &str = "Runner";
-pub const LOG_ORGB_FILE_NAME: &str = "OpenRGB";
 pub const CONFIG_FILE: &str = "config.yaml";
 
 // Socket method names (shared with the helper scripts and the Decky plugin)
@@ -64,13 +63,6 @@ pub static APP_DRAW_FILE: LazyLock<String> = LazyLock::new(|| {
         format!("/usr/share/applications/{EXEC_NAME}.desktop")
     }
 });
-pub static UDEV_RULES: LazyLock<String> = LazyLock::new(|| {
-    if *DEV_MODE {
-        format!("{}/OpenRGB/60-openrgb.rules", *ASSETS_DIR)
-    } else {
-        format!("/usr/lib/udev/rules.d/60-{EXEC_NAME}.rules")
-    }
-});
 
 pub static LOCK_FILE: LazyLock<String> = LazyLock::new(|| format!("{}/{APP_NAME}.lock", *XDG_RUNTIME_DIR));
 pub static SOCKET_FILE: LazyLock<String> = LazyLock::new(|| format!("{}/{APP_NAME}.sock", *XDG_RUNTIME_DIR));
@@ -79,7 +71,6 @@ pub static RCCDC_SOCKET_PATH: LazyLock<String> =
 
 pub static ASSET_ICON_FILE: LazyLock<String> = LazyLock::new(|| format!("{}/icons/icon.svg", *ASSETS_DIR));
 pub static ASSET_ICON_45_FILE: LazyLock<String> = LazyLock::new(|| format!("{}/icons/icon-45x45.png", *ASSETS_DIR));
-pub static ORGB_PATH: LazyLock<String> = LazyLock::new(|| format!("{}/OpenRGB/openrgb", *ASSETS_DIR));
 pub static DEV_MODE_FILE: LazyLock<String> = LazyLock::new(|| format!("{}/dev-mode.sh", *ASSETS_DIR));
 pub static RCCDC_ASSET_PATH: LazyLock<String> = LazyLock::new(|| format!("{}/RccDeckyCompanion", *ASSETS_DIR));
 

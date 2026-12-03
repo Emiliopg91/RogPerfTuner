@@ -3,7 +3,7 @@ import { Box, Button, FormControlLabel, Switch } from "@mui/material";
 
 import { BackendClient } from "@/utils/backend/client";
 import { BackendListener } from "@/utils/backend/listener";
-import { AppState, OpenGameConfig } from "@/utils/backend/models";
+import { AppState } from "@/utils/backend/models";
 import { useTranslate } from "@/context/I18nContext";
 import {
     ConfirmDialog,
@@ -12,9 +12,6 @@ import {
     Section,
     capitalize,
 } from "@/components/Common";
-import GamesDialog from "@/components/GamesDialog";
-import GameConfigDialog from "@/components/GameConfigDialog";
-import FanCurveDialog from "@/components/FanCurveDialog";
 
 /// Settings rows: toggle and label become cells of the `toggleTable` grid, so toggles line up on the left
 const toggleRow = { display: "contents" };
@@ -30,8 +27,6 @@ const toggleTable = {
 export default function MainView() {
     const t = useTranslate();
     const [state, setState] = useState<AppState | null>(null);
-    const [view, setView] = useState<string | null>(null);
-    const [gameConfig, setGameConfig] = useState<OpenGameConfig | null>(null);
     const colorTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
     const reload = useCallback(() => {
@@ -40,12 +35,7 @@ export default function MainView() {
 
     useEffect(() => {
         reload();
-        const unlisten = [
-            BackendListener.onStateChanged(reload),
-            BackendListener.onShowView(setView),
-            BackendListener.onOpenGameConfig(setGameConfig),
-        ];
-        return () => unlisten.forEach((u) => u());
+        return BackendListener.onStateChanged(reload);
     }, [reload]);
 
     if (!state) {
@@ -133,13 +123,19 @@ export default function MainView() {
                 )}
                 {state.fan_control && (
                     <Row label={t("fan.curves")}>
-                        <Button fullWidth onClick={() => setView("fans")}>
+                        <Button
+                            fullWidth
+                            onClick={() => BackendClient.openFansWindow()}
+                        >
                             {t("edit.curve")}
                         </Button>
                     </Row>
                 )}
                 <Row label={t("games")}>
-                    <Button fullWidth onClick={() => setView("games")}>
+                    <Button
+                        fullWidth
+                        onClick={() => BackendClient.openGamesWindow()}
+                    >
                         {t("label.game.configure")}
                     </Button>
                 </Row>
@@ -285,21 +281,6 @@ export default function MainView() {
                 </Box>
             </Section>
 
-            <GamesDialog
-                open={view === "games"}
-                onClose={() => setView(null)}
-                onEdit={(id) => setGameConfig({ id, first_run: false })}
-            />
-            {gameConfig && (
-                <GameConfigDialog
-                    id={gameConfig.id}
-                    firstRun={gameConfig.first_run}
-                    onClose={() => setGameConfig(null)}
-                />
-            )}
-            {view === "fans" && (
-                <FanCurveDialog onClose={() => setView(null)} />
-            )}
             <ConfirmDialog
                 open={state.ask_decky_install}
                 title={t("enable.decky.integration.title")}

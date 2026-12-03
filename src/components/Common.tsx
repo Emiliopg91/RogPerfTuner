@@ -117,6 +117,48 @@ export function OptionSelect<T extends string | number>({
     );
 }
 
+/// Content of a secondary window: scrollable body with the actions always visible at the bottom
+export function WindowLayout({
+    actions,
+    children,
+}: {
+    actions: ReactNode;
+    children: ReactNode;
+}) {
+    return (
+        <Box sx={{ display: "flex", flexDirection: "column", height: "100vh" }}>
+            <Box
+                sx={{
+                    flex: 1,
+                    minHeight: 0,
+                    overflowY: "auto",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: 2,
+                    p: 2,
+                    // Children keep their height, the body scrolls instead
+                    "& > *": { flexShrink: 0 },
+                }}
+            >
+                {children}
+            </Box>
+            <Box
+                sx={{
+                    display: "flex",
+                    flexWrap: "wrap",
+                    gap: 1,
+                    px: 2,
+                    py: 1,
+                    borderTop: 1,
+                    borderColor: "divider",
+                }}
+            >
+                {actions}
+            </Box>
+        </Box>
+    );
+}
+
 /// Yes/no confirmation (YesNoDialog)
 export function ConfirmDialog({
     open,

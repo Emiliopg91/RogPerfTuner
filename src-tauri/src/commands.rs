@@ -9,7 +9,7 @@ use crate::{
     dto::{
         app::{AppState, Bootstrap, BrightnessOption},
         fans::{FanCurveSet, FanCurves},
-        games::{GameConfigDetails, GameConfigEntry, GameListItem, GameSuggestion},
+        games::{GameConfigDetails, GameConfigEntry, GameListItem, GameSuggestion, OpenGameConfig},
     },
     features::features,
     models::{
@@ -17,8 +17,9 @@ use crate::{
         performance::PerformanceProfile,
         settings::GameEntry,
     },
-    services::{application, hardware, openrgb, performance, steam},
+    services::{application, hardware, performance, rgb, steam},
     utils::{self, constants, shell::Shell, translator},
+    windows,
 };
 
 /// Runs blocking service code outside the main/async threads.
@@ -57,7 +58,7 @@ pub async fn submit_password(password: String) -> Result<bool, String> {
 pub async fn get_state() -> Result<AppState, String> {
     blocking(|| {
         let perf = performance::get();
-        let rgb = openrgb::get();
+        let rgb = rgb::get();
         let hw = hardware::get();
         AppState {
             profile: perf.performance_profile().as_str().to_string(),
@@ -128,18 +129,18 @@ pub async fn set_ssd_scheduler(scheduler: String) -> Result<(), String> {
 
 #[tauri::command]
 pub async fn set_effect(effect: String) -> Result<(), String> {
-    blocking(move || openrgb::get().set_effect(&effect, false)).await
+    blocking(move || rgb::get().set_effect(&effect, false)).await
 }
 
 #[tauri::command]
 pub async fn set_brightness(brightness: u32) -> Result<(), String> {
     let level = RgbBrightness::try_from(brightness)?;
-    blocking(move || openrgb::get().set_brightness(level)).await
+    blocking(move || rgb::get().set_brightness(level)).await
 }
 
 #[tauri::command]
 pub async fn set_color(color: String) -> Result<(), String> {
-    blocking(move || openrgb::get().set_color(&color)).await
+    blocking(move || rgb::get().set_color(&color)).await
 }
 
 #[tauri::command]
@@ -316,7 +317,22 @@ pub async fn save_fan_curves(curves: BTreeMap<String, HashMap<String, FanCurveDa
 
 #[tauri::command]
 pub fn hide_window(app: AppHandle) {
-    crate::hide_main_window(&app);
+    windows::hide_main(&app);
+}
+
+#[tauri::command]
+pub async fn open_games_window(app: AppHandle) -> Result<(), String> {
+    blocking(move || windows::open_games(&app)).await
+}
+
+#[tauri::command]
+pub async fn open_fans_window(app: AppHandle) -> Result<(), String> {
+    blocking(move || windows::open_fans(&app)).await
+}
+
+#[tauri::command]
+pub fn take_pending_game() -> Option<OpenGameConfig> {
+    windows::take_pending_game()
 }
 
 #[tauri::command]

@@ -14,8 +14,9 @@ use crate::{
         hardware::{BatteryThreshold, RgbBrightness},
         performance::PerformanceProfile,
     },
-    services::{hardware, openrgb, performance, steam},
+    services::{hardware, performance, rgb, steam},
     utils::{capitalize, constants, translator::translate},
+    windows,
 };
 
 /// Check items grouped by the value they represent, to refresh their state on events.
@@ -61,7 +62,7 @@ fn title(app: &AppHandle, text: &str) -> tauri::Result<MenuItem<Wry>> {
 
 pub fn build(app: &AppHandle) -> tauri::Result<()> {
     let perf = performance::get();
-    let rgb = openrgb::get();
+    let rgb = rgb::get();
     let hw = hardware::get();
     let mut items = TrayItems::default();
     let mut entries: Vec<Box<dyn IsMenuItem<Wry>>> = vec![];
@@ -136,8 +137,7 @@ pub fn build(app: &AppHandle) -> tauri::Result<()> {
     // Logs
     let log_main = MenuItem::with_id(app, "log:main", translate("open.log"), true, None::<&str>)?;
     let log_runner = MenuItem::with_id(app, "log:runner", translate("open.log.runner"), true, None::<&str>)?;
-    let log_orgb = MenuItem::with_id(app, "log:orgb", translate("open.log.openrgb"), true, None::<&str>)?;
-    entries.push(Box::new(Submenu::with_items(app, translate("logs"), true, &[&log_main, &log_runner, &log_orgb])?));
+    entries.push(Box::new(Submenu::with_items(app, translate("logs"), true, &[&log_main, &log_runner])?));
     entries.push(Box::new(sep()?));
 
     if *constants::DEV_MODE {
@@ -170,7 +170,7 @@ pub fn build(app: &AppHandle) -> tauri::Result<()> {
                 ..
             } = event
             {
-                crate::show_main_window(tray.app_handle(), None);
+                windows::show_main(tray.app_handle());
             }
         })
         .build(app)?;
@@ -197,10 +197,10 @@ fn on_menu_event(app: &AppHandle, id: &str) {
                 }
             }
             "ssd" => performance::get().set_ssd_scheduler(value, false),
-            "effect" => openrgb::get().set_effect(value, false),
+            "effect" => rgb::get().set_effect(value, false),
             "brightness" => {
                 if let Some(b) = value.parse::<u32>().ok().and_then(|v| RgbBrightness::try_from(v).ok()) {
-                    openrgb::get().set_brightness(b);
+                    rgb::get().set_brightness(b);
                 }
             }
             "charge" => {
@@ -211,13 +211,12 @@ fn on_menu_event(app: &AppHandle, id: &str) {
             "boot" => {
                 let _ = hardware::get().set_boot_sound(value == "true");
             }
-            "fans" => crate::show_main_window(&app, Some("fans".into())),
-            "games" => crate::show_main_window(&app, Some("games".into())),
-            "open" => crate::show_main_window(&app, None),
+            "fans" => windows::open_fans(&app),
+            "games" => windows::open_games(&app),
+            "open" => windows::show_main(&app),
             "log" => {
                 let file = match value {
                     "runner" => constants::LOG_RUNNER_FILE_NAME,
-                    "orgb" => constants::LOG_ORGB_FILE_NAME,
                     _ => constants::LOG_FILE_NAME,
                 };
                 let _ = std::process::Command::new("xdg-open")
@@ -254,7 +253,7 @@ pub fn refresh() {
         return;
     };
     let perf = performance::get();
-    let rgb = openrgb::get();
+    let rgb = rgb::get();
     let hw = hardware::get();
     let no_games = steam::get().running_games().is_empty();
     set_group(&items.profiles, perf.performance_profile().as_str(), no_games && !hw.on_battery());

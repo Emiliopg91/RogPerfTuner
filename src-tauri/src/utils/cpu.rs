@@ -21,18 +21,7 @@ fn read_cpu() -> (u64, u64) {
     (active, total)
 }
 
-/// CPU usage ratio (0..1) sampled over `interval_ms`.
-pub fn cpu_use_rate(interval_ms: u64) -> f64 {
-    let (a1, t1) = read_cpu();
-    sleep_ms(interval_ms);
-    let (a2, t2) = read_cpu();
-    if t2 <= t1 {
-        return 0.0;
-    }
-    (a2.saturating_sub(a1)) as f64 / (t2 - t1) as f64
-}
-
-/// Like `cpu_use_rate`, but checks `stop` every 100ms and returns `None` as soon as it is set.
+/// CPU usage ratio (0..1) sampled over `interval_ms`. Checks `stop` every 100ms and returns `None` as soon as it is set.
 pub fn cpu_use_rate_until(interval_ms: u64, stop: &AtomicBool) -> Option<f64> {
     let (a1, t1) = read_cpu();
     let mut remaining = interval_ms;

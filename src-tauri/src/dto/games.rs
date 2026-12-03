@@ -121,7 +121,7 @@ pub struct GameSuggestion {
     pub env: Option<String>,
 }
 
-/// Payload of `open_game_config`
+/// Game whose configuration the games window must open
 #[derive(Debug, Clone, Serialize)]
 pub struct OpenGameConfig {
     pub id: u32,

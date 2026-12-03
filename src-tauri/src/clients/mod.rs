@@ -5,7 +5,6 @@ pub mod dbus;
 pub mod file;
 pub mod lib;
 pub mod shell;
-pub mod tcp;
 pub mod unix_socket;
 
 use crate::utils::shell::ShellError;
