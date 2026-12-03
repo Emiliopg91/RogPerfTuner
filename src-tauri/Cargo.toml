@@ -1,6 +1,6 @@
 [package]
 name = "rog-perf-tuner"
-version = "5.0.0"
+version = "5.1.0"
 description = "An utility to manage Asus Rog laptop performance"
 authors = ["Emiliopg91 <ojosdeserbio@gmail.com>"]
 edition = "2024"
