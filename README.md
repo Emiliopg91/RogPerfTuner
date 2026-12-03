@@ -131,34 +131,34 @@ make build    # release binary in src-tauri/target/release
 Every client, server and lighting effect lives in its own file, grouped in submodules; each `mod.rs` only holds
 what its module shares.
 
-| Path | Contents |
-|------|----------|
-| `src-tauri/src/models` | Config (`config.yaml`), profiles, fan curves, socket messages |
-| `src-tauri/src/clients/file` | sysfs/procfs clients (battery, boost, governor, schedulers...) |
-| `src-tauri/src/clients/file/firmware/asus_armoury` | One file per asus-armoury attribute (PL1/2/3, Nvidia, boot sound, panel OD) |
-| `src-tauri/src/clients/shell` | asusctl, scxctl, flatpak |
-| `src-tauri/src/clients/dbus` | asusd platform, desktop notifications |
-| `src-tauri/src/clients/lib` | USB devices (sysfs instead of libudev) |
-| `src-tauri/src/clients/unix_socket` | Decky plugin and running instance clients |
-| `src-tauri/src/services` | Application, hardware, RGB, performance, Steam, configuration |
-| `src-tauri/src/servers` | Unix socket server |
-| `src-tauri/src/utils` | Logger, shell, event bus, translations, files, processes... |
-| `src-tauri/src/cli.rs` | `-p -e -i -d -s -k -m -v -h -r -f --completion` |
-| `src-tauri/src/commands.rs`, `events.rs`, `dto/` | Frontend API |
-| `src-tauri/src/tray.rs` | Tray menu |
-| `src-tauri/src/windows.rs` | Main, games and fan curves windows |
-| `src/` | React UI (main window, games window with the config editor, fan curves window) |
+| Path                                               | Contents                                                                       |
+| -------------------------------------------------- | ------------------------------------------------------------------------------ |
+| `src-tauri/src/models`                             | Config (`config.yaml`), profiles, fan curves, socket messages                  |
+| `src-tauri/src/clients/file`                       | sysfs/procfs clients (battery, boost, governor, schedulers...)                 |
+| `src-tauri/src/clients/file/firmware/asus_armoury` | One file per asus-armoury attribute (PL1/2/3, Nvidia, boot sound, panel OD)    |
+| `src-tauri/src/clients/shell`                      | asusctl, scxctl, flatpak                                                       |
+| `src-tauri/src/clients/dbus`                       | asusd platform, desktop notifications                                          |
+| `src-tauri/src/clients/lib`                        | USB devices (sysfs instead of libudev)                                         |
+| `src-tauri/src/clients/unix_socket`                | Decky plugin and running instance clients                                      |
+| `src-tauri/src/services`                           | Application, hardware, RGB, performance, Steam, configuration                  |
+| `src-tauri/src/servers`                            | Unix socket server                                                             |
+| `src-tauri/src/utils`                              | Logger, shell, event bus, translations, files, processes...                    |
+| `src-tauri/src/cli.rs`                             | `-p -e -i -d -s -k -m -v -h -r -f --completion`                                |
+| `src-tauri/src/commands.rs`, `events.rs`, `dto/`   | Frontend API                                                                   |
+| `src-tauri/src/tray.rs`                            | Tray menu                                                                      |
+| `src-tauri/src/windows.rs`                         | Main, games and fan curves windows                                             |
+| `src/`                                             | React UI (main window, games window with the config editor, fan curves window) |
 
 The lighting engine talks to the devices through `hidraw` and doesn't depend on the application:
 
-| Path | Contents |
-|------|----------|
-| `rog-rgb/src/engine.rs` | Entry point: device detection and running effect |
-| `rog-rgb/src/effects` | One file per lighting effect |
-| `rog-rgb/src/catalog.rs` | Supported devices and how to recognize them |
-| `rog-rgb/src/drivers` | One file per protocol, tested against the reports OpenRGB sends (`golden.txt`) |
-| `rog-rgb/src/data` | LED layouts |
-| `rog-rgb/udev` | udev rules, generated from the catalog |
+| Path                     | Contents                                                                       |
+| ------------------------ | ------------------------------------------------------------------------------ |
+| `rog-rgb/src/engine.rs`  | Entry point: device detection and running effect                               |
+| `rog-rgb/src/effects`    | One file per lighting effect                                                   |
+| `rog-rgb/src/catalog.rs` | Supported devices and how to recognize them                                    |
+| `rog-rgb/src/drivers`    | One file per protocol, tested against the reports OpenRGB sends (`golden.txt`) |
+| `rog-rgb/src/data`       | LED layouts                                                                    |
+| `rog-rgb/udev`           | udev rules, generated from the catalog                                         |
 
 ```bash
 cd rog-rgb
@@ -182,8 +182,6 @@ Thanks to the following for making this plugin possible:
 - [Bazzite](https://github.com/ublue-os/bazzite/) thank you because you made Linux gaming beautiful for me
 
 - [Asusctl](https://gitlab.com/asus-linux/asusctl/) for giving the base for performance profiles
-
-- [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB/) whose device protocols and LED layouts are the base of the lighting engine
 
 - [MangoHUD](https://github.com/flightlessmango/MangoHud/) used for showing performance metrics in-game
 
