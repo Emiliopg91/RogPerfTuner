@@ -4,6 +4,7 @@ version = "5.0.0"
 description = "An utility to manage Asus Rog laptop performance"
 authors = ["Emiliopg91 <ojosdeserbio@gmail.com>"]
 edition = "2024"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/Emiliopg91/RogPerfTuner"
 categories = ["Utilities"]
 

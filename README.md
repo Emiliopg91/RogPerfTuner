@@ -26,6 +26,8 @@
 
 - [Attribution](#attribution)
 
+- [License](#license)
+
 ## Description
 
 Are you tired of having to manually adjust operating system settings to get the most out of your Asus ROG?
@@ -177,14 +179,27 @@ types live in `src-tauri/src/dto` (no serde renames) and every `emit` lives in `
 
 ## Attribution
 
-Thanks to the following for making this plugin possible:
+Thanks to the following for making this application possible:
 
-- [Bazzite](https://github.com/ublue-os/bazzite/) thank you because you made Linux gaming beautiful for me
+| Project                                                            | Used for                                                                             | License          |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ---------------- |
+| [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB/)             | Its device protocols and LED layouts are the base of the lighting engine (`rog-rgb`) | GPL-2.0-or-later |
+| [Asusctl](https://gitlab.com/asus-linux/asusctl/)                  | Base for performance profiles, called as an external program                         | MPL-2.0          |
+| [MangoHUD](https://github.com/flightlessmango/MangoHud/)           | Shows performance metrics in-game, called as an external program                     | MIT              |
+| [Decky loader](https://github.com/SteamDeckHomebrew/decky-loader/) | Allows Steam integration                                                             | GPL-2.0          |
+| [Gamemode](https://github.com/FeralInteractive/gamemode/)          | Inspiration about game processes optimizations                                       | BSD-3-Clause     |
+| [Bazzite](https://github.com/ublue-os/bazzite/)                    | Thank you because you made Linux gaming beautiful for me                             | Apache-2.0       |
 
-- [Asusctl](https://gitlab.com/asus-linux/asusctl/) for giving the base for performance profiles
+## License
 
-- [MangoHUD](https://github.com/flightlessmango/MangoHud/) used for showing performance metrics in-game
+RogPerfTuner is distributed under the [GNU General Public License v3.0 or later](./LICENSE). These parts have their own:
 
-- [Gamemode](https://github.com/FeralInteractive/gamemode/) to give inspiration about game processes optimizations
+- `rog-rgb`, derived from OpenRGB: [GPL-2.0-or-later](./rog-rgb/LICENSE)
+- [RccDeckyCompanion](https://github.com/Emiliopg91/RccDeckyCompanion), the bundled Decky plugin: BSD-3-Clause
 
-- [Decky loader](https://github.com/SteamDeckHomebrew/decky-loader/) for allowing Steam integration
+The application as a whole can't be GPL-2.0: it links Apache-2.0 libraries, which are only compatible with version 3.
+
+`make licenses` collects the licenses of every library distributed with the application in
+`build/THIRD-PARTY-LICENSES`. The package installs it in `/usr/share/licenses`.
+
+RogPerfTuner isn't affiliated with ASUS. ASUS, ROG, TUF Gaming and Aura are trademarks of ASUSTeK Computer Inc.

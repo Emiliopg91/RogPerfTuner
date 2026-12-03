@@ -1,5 +1,5 @@
 # pylint: disable=missing-function-docstring
-"""Project tasks called from the Makefile: bundled assets, versioning and local install."""
+"""Project tasks called from the Makefile: bundled assets, licenses, versioning and local install."""
 
 import json
 import os
@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 SUBMODULE_DIR = ROOT / "submodules"
 RCCDC_DIR = SUBMODULE_DIR / "RccDeckyCompanion"
 ASSETS_DIR = ROOT / "build" / "assets"
+LICENSES_FILE = ROOT / "build" / "THIRD-PARTY-LICENSES"
 
 os.chdir(ROOT)
 
@@ -58,6 +59,80 @@ def assets():
     (ASSETS_DIR / "dev-mode.sh").chmod(0o755)
     # Left by the versions that bundled OpenRGB
     shutil.rmtree(ASSETS_DIR / "OpenRGB", ignore_errors=True)
+
+
+# ---------------- licenses ----------------
+
+
+def output(cmd, cwd=None):
+    return json.loads(subprocess.check_output(cmd, cwd=cwd, text=True))
+
+
+def rust_packages():
+    """Crates linked into the binary: (name, version, license, url, folder)."""
+    target = "x86_64-unknown-linux-gnu"
+    meta = output(
+        ["cargo", "metadata", "--format-version", "1", "--filter-platform", target], cwd=ROOT / "src-tauri"
+    )
+    nodes = {n["id"]: n for n in meta["resolve"]["nodes"]}
+    pending, seen = [meta["resolve"]["root"]], set()
+    while pending:
+        node = pending.pop()
+        if node not in seen:
+            seen.add(node)
+            # Neither the build nor the dev dependencies
+            pending += [d["pkg"] for d in nodes[node]["deps"] if any(k["kind"] is None for k in d["dep_kinds"])]
+    for p in meta["packages"]:
+        # The ones without source are ours
+        if p["id"] in seen and p["source"]:
+            yield p["name"], p["version"], p["license"], p["repository"], Path(p["manifest_path"]).parent
+
+
+def npm_package(folder):
+    data = json.loads((folder / "package.json").read_text(encoding="utf-8"))
+    repo = data.get("repository") or ""
+    url = repo.get("url") if isinstance(repo, dict) else repo
+    return data["name"], data["version"], data.get("license"), url or data.get("homepage"), folder
+
+
+def frontend_packages():
+    for packages in output(["pnpm", "licenses", "list", "--prod", "--json"]).values():
+        for p in packages:
+            yield from (npm_package(Path(folder)) for folder in p["paths"])
+
+
+def decky_packages():
+    """Packages bundled in the Decky plugin, taken from its source map."""
+    sources = json.loads((ASSETS_DIR / "RccDeckyCompanion/dist/index.js.map").read_text(encoding="utf-8"))["sources"]
+    names = {m[1] for s in sources if (m := re.search(r".*node_modules/((?:@[^/]+/)?[^/]+)/", s))}
+    for name in names:
+        yield npm_package(RCCDC_DIR / "node_modules" / name)
+
+
+def licenses():
+    """Notices of everything distributed in the package, as their licenses require."""
+    packages = {}
+    for p in [*rust_packages(), *frontend_packages(), *decky_packages()]:
+        packages[p[:2]] = p
+
+    # Most of them share the same text
+    summary, texts = [], {}
+    for (name, version), (_, _, spdx, url, folder) in sorted(packages.items()):
+        if not spdx:
+            sys.exit(f"{name} {version} has no license")
+        summary.append(f"{name} {version}: {spdx} ({url or 'no repository'})")
+        for file in sorted(folder.iterdir()):
+            if file.is_file() and re.match(r"(un)?licen[sc]e|copying|notice|copyright", file.name, re.I):
+                text = file.read_text(encoding="utf-8", errors="replace").strip()
+                texts.setdefault(text, []).append(f"{name} {version}")
+
+    line = "=" * 80
+    out = ["Third-party software distributed with RogPerfTuner", "", *summary]
+    for text, users in texts.items():
+        out += ["", line, ", ".join(dict.fromkeys(users)), line, "", text]
+    LICENSES_FILE.parent.mkdir(exist_ok=True)
+    LICENSES_FILE.write_text("\n".join(out) + "\n", encoding="utf-8")
+    print(f"Licenses of {len(summary)} packages written to {LICENSES_FILE.relative_to(ROOT)}")
 
 
 # ---------------- clean ----------------
@@ -120,6 +195,7 @@ COMMANDS = {
     "clean": clean,
     "increase_version": increase_version,
     "install": install,
+    "licenses": licenses,
     "version": lambda: print(get_version()),
 }
 

@@ -1,9 +1,12 @@
-.PHONY: assets run build lint test clean release increase_version install update
+.PHONY: assets licenses run build lint test clean release increase_version install update
 
 TASKS := python3 resources/scripts/tasks.py
 
 assets:
 	@$(TASKS) assets
+
+licenses: assets node_modules
+	@$(TASKS) licenses
 
 node_modules: package.json pnpm-lock.yaml
 	@pnpm install --frozen-lockfile
@@ -12,7 +15,7 @@ node_modules: package.json pnpm-lock.yaml
 run: assets node_modules
 	@DEV_MODE=1 pnpm tauri dev
 
-build: assets node_modules
+build: assets node_modules licenses
 	@pnpm tauri build --no-bundle
 
 lint: node_modules

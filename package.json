@@ -1,6 +1,7 @@
 {
   "name": "rog-perf-tuner",
   "private": true,
+  "license": "GPL-3.0-or-later",
   "version": "5.0.0",
   "type": "module",
   "scripts": {
